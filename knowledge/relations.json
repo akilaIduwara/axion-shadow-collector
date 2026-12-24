@@ -1,0 +1,202 @@
+[
+ {
+  "a": "SMC-008",
+  "b": "SMC-009",
+  "kind": "shares",
+  "why": "BOS and CHoCH both close beyond the last confirmed swing; only the trend before differs",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-009",
+  "b": "SMC-010",
+  "kind": "shares",
+  "why": "MSS is a CHoCH with a displacement candle",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-010",
+  "b": "SMC-029",
+  "kind": "shares",
+  "why": "MSS requires displacement",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-016",
+  "b": "SMC-029",
+  "kind": "overlaps",
+  "why": "a three-candle gap usually comes from a displacement candle",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-025",
+  "b": "SMC-009",
+  "kind": "complements",
+  "why": "a sweep of liquidity followed by a change of character is the usual reversal story",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-023",
+  "b": "SMC-025",
+  "kind": "complements",
+  "why": "equal highs/lows are where sweeps are expected",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-036",
+  "b": "SMC-001",
+  "kind": "shares",
+  "why": "structure labels are made of swing points",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-001",
+  "b": "SMC-008",
+  "kind": "shares",
+  "why": "BOS uses the structure labels",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-007",
+  "b": "IND-008",
+  "kind": "overlaps",
+  "why": "Stochastic RSI is computed from RSI",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-002",
+  "b": "IND-009",
+  "kind": "overlaps",
+  "why": "MACD is the difference of two EMAs",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-012",
+  "b": "IND-037",
+  "kind": "shares",
+  "why": "the volatility regime is ranked ATR",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-013",
+  "b": "IND-014",
+  "kind": "overlaps",
+  "why": "Bollinger and Keltner both measure distance from an average in volatility units",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-005",
+  "b": "IND-006",
+  "kind": "shares",
+  "why": "anchored and rolling VWAP use the same volume-weighted price",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-035",
+  "b": "VOF-001",
+  "kind": "shares",
+  "why": "relative volume and volume spikes are the same measurement",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "VOF-004",
+  "b": "VOF-005",
+  "kind": "shares",
+  "why": "CVD is the running sum of volume delta",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "ICT-001",
+  "b": "SMC-001",
+  "kind": "shares",
+  "why": "ICT market structure is the SMC structure",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "ICT-024",
+  "b": "SMC-025",
+  "kind": "shares",
+  "why": "Turtle Soup is a failed breakout below a range low, i.e. a sweep",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "ICT-007",
+  "b": "IND-031",
+  "kind": "shares",
+  "why": "OTE is a Fibonacci retracement zone (62 to 79%)",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "MKT-013",
+  "b": "MKT-011",
+  "kind": "complements",
+  "why": "market-wide panic and crash recovery: the live crash rule",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "DER-003",
+  "b": "DER-013",
+  "kind": "complements",
+  "why": "funding extremes and squeezes",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "NFM-002",
+  "b": "DER-009",
+  "kind": "complements",
+  "why": "delistings and liquidation cascades (no liquidation history)",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-016",
+  "b": "IND-002",
+  "kind": "overlaps",
+  "why": "Ichimoku lines are moving midpoints, like averages",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "PA-005",
+  "b": "IND-015",
+  "kind": "shares",
+  "why": "a breakout of N bars is a Donchian channel break",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "SMC-025",
+  "b": "PA-007",
+  "kind": "shares",
+  "why": "a sweep that closes back inside is a false breakout",
+  "status": "HYPOTHESIS",
+  "measured": null
+ },
+ {
+  "a": "IND-007",
+  "b": "IND-019",
+  "kind": "overlaps",
+  "why": "RSI and CCI are both bounded momentum oscillators",
+  "status": "HYPOTHESIS",
+  "measured": null
+ }
+]

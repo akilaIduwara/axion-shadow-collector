@@ -1,0 +1,42 @@
+{
+ "logreg": {
+  "calibration_period": [
+   "2026-08-01",
+   "2026-10-01"
+  ],
+  "calibration_rows": 331,
+  "cut_rule": "90th percentile of calibration-period scores (Phase 5 spec5.json selection rule)",
+  "json": "logreg.json",
+  "json_sha256": "4c141e48fc48604e86726c0114cceeb4cd963eebdc8808a2c8a7fd4c8bd03138",
+  "model_id": "P5-Futures-logreg-2026-10-01-685058da",
+  "parity_max_abs_diff": 2.220446049250313e-16,
+  "parity_rows": 41377,
+  "phase5_test_fold_selected": {
+   "test_mean": -0.03083,
+   "test_selected": 21
+  },
+  "selection_cut": 0.42442823882632674,
+  "source_artifact_sha256": "4019c30252397e1417cc1503a90974d43cd11821dc2e5d639da91f0deba588ec",
+  "training_label_end_ms": 1785254400000
+ },
+ "ridge": {
+  "calibration_period": [
+   "2026-08-01",
+   "2026-10-01"
+  ],
+  "calibration_rows": 331,
+  "cut_rule": "90th percentile of calibration-period scores (Phase 5 spec5.json selection rule)",
+  "json": "ridge.json",
+  "json_sha256": "d7304fb0447a0dc26ac4d796d585f1bbd38ea0076cb5d67b27bbb6981ba2646f",
+  "model_id": "P5-Futures-ridge-2026-10-01-685058da",
+  "parity_max_abs_diff": 0.0,
+  "parity_rows": 41377,
+  "phase5_test_fold_selected": {
+   "test_mean": -0.03356,
+   "test_selected": 20
+  },
+  "selection_cut": -0.009359516927389344,
+  "source_artifact_sha256": "b961a6c57b6623c5b2010942f134bb7c5f1c2e0d8a534ea946ed8274d7a21983",
+  "training_label_end_ms": 1785254400000
+ }
+}

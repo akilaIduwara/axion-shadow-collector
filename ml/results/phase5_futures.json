@@ -1,0 +1,6235 @@
+{
+ "market": "Futures",
+ "spec_sha256": "685058da3c1fc36c52d35d5b00235905c041dd09a1802bff6b3b3abe3f176560",
+ "dataset": {
+  "market": "Futures",
+  "version": "2a9f1fe762142d9a",
+  "sources": {
+   "candidates": "90911904497aa8a05df048ce79a7e9045be8b4b79230c1ab987eb6c62a56cd80",
+   "cube": "futures",
+   "cube_hours": 29976,
+   "cube_last": 1796079600000,
+   "funding": "1e185c4d60c613170b6cd311b19e64cc1993fff0ca1e8221a1d3c598b7943147"
+  },
+  "rows": 131834,
+  "status": {
+   "UNFILLABLE": 90456,
+   "RESOLVED": 41365,
+   "INCOMPLETE": 12,
+   "NO_STOP": 1
+  },
+  "adverse_status": {
+   "UNFILLABLE": 90452,
+   "RESOLVED": 37022,
+   "NO_STOP": 4343,
+   "INCOMPLETE": 17
+  },
+  "seconds": 17.7,
+  "first": 1689069600000,
+  "last": 1796083200000
+ },
+ "folds": [
+  {
+   "test_start": "2024-07-01",
+   "test_end": "2024-10-01",
+   "calib_start": "2024-05-01",
+   "train_rows": 9667,
+   "calib_rows": 1984,
+   "test_rows": 2498,
+   "status": "OK",
+   "train_last_label_end": 1714258800000,
+   "train_pool": 2508,
+   "calib_pool": 516,
+   "test_pool": 645
+  },
+  {
+   "test_start": "2024-10-01",
+   "test_end": "2025-01-01",
+   "calib_start": "2024-08-01",
+   "train_rows": 12693,
+   "calib_rows": 1464,
+   "test_rows": 3946,
+   "status": "OK",
+   "train_last_label_end": 1722207600000,
+   "train_pool": 3292,
+   "calib_pool": 381,
+   "test_pool": 971
+  },
+  {
+   "test_start": "2025-01-01",
+   "test_end": "2025-04-01",
+   "calib_start": "2024-11-01",
+   "train_rows": 15064,
+   "calib_rows": 2998,
+   "test_rows": 3037,
+   "status": "OK",
+   "train_last_label_end": 1730156400000,
+   "train_pool": 3929,
+   "calib_pool": 708,
+   "test_pool": 744
+  },
+  {
+   "test_start": "2025-04-01",
+   "test_end": "2025-07-01",
+   "calib_start": "2025-02-01",
+   "train_rows": 19322,
+   "calib_rows": 1744,
+   "test_rows": 3172,
+   "status": "OK",
+   "train_last_label_end": 1738101600000,
+   "train_pool": 4962,
+   "calib_pool": 423,
+   "test_pool": 805
+  },
+  {
+   "test_start": "2025-07-01",
+   "test_end": "2025-10-01",
+   "calib_start": "2025-05-01",
+   "train_rows": 22114,
+   "calib_rows": 2135,
+   "test_rows": 4699,
+   "status": "OK",
+   "train_last_label_end": 1745791200000,
+   "train_pool": 5646,
+   "calib_pool": 539,
+   "test_pool": 1169
+  },
+  {
+   "test_start": "2025-10-01",
+   "test_end": "2026-01-01",
+   "calib_start": "2025-08-01",
+   "train_rows": 26004,
+   "calib_rows": 2791,
+   "test_rows": 3804,
+   "status": "OK",
+   "train_last_label_end": 1753743600000,
+   "train_pool": 6610,
+   "calib_pool": 710,
+   "test_pool": 937
+  },
+  {
+   "test_start": "2026-01-01",
+   "test_end": "2026-04-01",
+   "calib_start": "2025-11-01",
+   "train_rows": 30723,
+   "calib_rows": 1987,
+   "test_rows": 2673,
+   "status": "OK",
+   "train_last_label_end": 1761688800000,
+   "train_pool": 7791,
+   "calib_pool": 490,
+   "test_pool": 623
+  },
+  {
+   "test_start": "2026-04-01",
+   "test_end": "2026-07-01",
+   "calib_start": "2026-02-01",
+   "train_rows": 33685,
+   "calib_rows": 1833,
+   "test_rows": 2597,
+   "status": "OK",
+   "train_last_label_end": 1769641200000,
+   "train_pool": 8532,
+   "calib_pool": 408,
+   "test_pool": 612
+  },
+  {
+   "test_start": "2026-07-01",
+   "test_end": "2026-10-01",
+   "calib_start": "2026-05-01",
+   "train_rows": 36335,
+   "calib_rows": 1747,
+   "test_rows": 2160,
+   "status": "OK",
+   "train_last_label_end": 1777327200000,
+   "train_pool": 9142,
+   "calib_pool": 402,
+   "test_pool": 514
+  },
+  {
+   "test_start": "2026-10-01",
+   "test_end": "2027-01-01",
+   "calib_start": "2026-08-01",
+   "train_rows": 38876,
+   "calib_rows": 1412,
+   "test_rows": 936,
+   "status": "OK",
+   "train_last_label_end": 1785279600000,
+   "train_pool": 9732,
+   "calib_pool": 331,
+   "test_pool": 237
+  }
+ ],
+ "configurations_counted_for_bonferroni": 75,
+ "models_registered": 0,
+ "gates": {
+  "G0": {
+   "normal": {
+    "n": 29510,
+    "events": 883,
+    "win_rate": 0.3526,
+    "mean": -0.00214,
+    "median": -0.00834,
+    "ci95": [
+     -0.0036,
+     -0.00063
+    ],
+    "ci_bonferroni": [
+     -0.00462,
+     0.00044
+    ],
+    "profit_factor": 0.907,
+    "max_drawdown_daily_mean_sum": -2.1957,
+    "worst": -1.70148,
+    "p05": -0.09844,
+    "p01": -0.19358,
+    "mean_mae": -0.04027,
+    "mean_hours_held": 12.5,
+    "per_month": 1016.1,
+    "ambiguous_share": 0.0672
+   },
+   "adverse": {
+    "n": 26418,
+    "events": 883,
+    "win_rate": 0.3484,
+    "mean": -0.00349,
+    "median": -0.01137,
+    "ci95": [
+     -0.00531,
+     -0.00167
+    ],
+    "ci_bonferroni": [
+     -0.00627,
+     -0.00022
+    ],
+    "profit_factor": 0.871,
+    "max_drawdown_daily_mean_sum": -3.6916,
+    "worst": -1.67839,
+    "p05": -0.10968,
+    "p01": -0.20934,
+    "mean_mae": -0.04538,
+    "mean_hours_held": 15.6,
+    "per_month": 910.5,
+    "ambiguous_share": 0.0469
+   },
+   "fees_doubled": {
+    "n": 29510,
+    "events": 883,
+    "win_rate": 0.3507,
+    "mean": -0.00314,
+    "median": -0.00934,
+    "ci95": [
+     -0.0046,
+     -0.00163
+    ],
+    "ci_bonferroni": [
+     -0.0046,
+     -0.00163
+    ],
+    "profit_factor": 0.867,
+    "max_drawdown_daily_mean_sum": -3.0694,
+    "worst": -1.70248,
+    "p05": -0.09944,
+    "p01": -0.19458,
+    "mean_mae": -0.04027,
+    "mean_hours_held": 12.5,
+    "per_month": 1016.1,
+    "ambiguous_share": 0.0672
+   },
+   "gross_mean": -0.00201,
+   "folds_beating_G2": "7 of 10",
+   "fold_means": [
+    -0.00114,
+    -0.00204,
+    -0.00275,
+    -0.00367,
+    0.00076,
+    -0.00279,
+    0.00234,
+    -0.00603,
+    -0.00618,
+    -0.00258
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00531
+  },
+  "G1": {
+   "normal": {
+    "n": 20617,
+    "events": 883,
+    "win_rate": 0.3654,
+    "mean": -0.00276,
+    "median": -0.00954,
+    "ci95": [
+     -0.00421,
+     -0.00136
+    ],
+    "ci_bonferroni": [
+     -0.00509,
+     -0.00052
+    ],
+    "profit_factor": 0.878,
+    "max_drawdown_daily_mean_sum": -2.6131,
+    "worst": -0.27563,
+    "p05": -0.09635,
+    "p01": -0.16451,
+    "mean_mae": -0.03891,
+    "mean_hours_held": 13.5,
+    "per_month": 710.6,
+    "ambiguous_share": 0.044
+   },
+   "adverse": {
+    "n": 18734,
+    "events": 883,
+    "win_rate": 0.3545,
+    "mean": -0.00407,
+    "median": -0.01218,
+    "ci95": [
+     -0.00581,
+     -0.00237
+    ],
+    "ci_bonferroni": [
+     -0.00702,
+     -0.00122
+    ],
+    "profit_factor": 0.846,
+    "max_drawdown_daily_mean_sum": -4.0522,
+    "worst": -1.29517,
+    "p05": -0.10681,
+    "p01": -0.179,
+    "mean_mae": -0.04346,
+    "mean_hours_held": 16.2,
+    "per_month": 645.7,
+    "ambiguous_share": 0.0405
+   },
+   "fees_doubled": {
+    "n": 20617,
+    "events": 883,
+    "win_rate": 0.3647,
+    "mean": -0.00376,
+    "median": -0.01054,
+    "ci95": [
+     -0.00521,
+     -0.00236
+    ],
+    "ci_bonferroni": [
+     -0.00521,
+     -0.00236
+    ],
+    "profit_factor": 0.839,
+    "max_drawdown_daily_mean_sum": -3.465,
+    "worst": -0.27663,
+    "p05": -0.09735,
+    "p01": -0.16551,
+    "mean_mae": -0.03891,
+    "mean_hours_held": 13.5,
+    "per_month": 710.6,
+    "ambiguous_share": 0.044
+   },
+   "gross_mean": -0.00263,
+   "folds_beating_G2": "6 of 10",
+   "fold_means": [
+    0.0003,
+    -0.00154,
+    -0.00091,
+    -0.0045,
+    -0.00304,
+    -0.00592,
+    -0.00209,
+    -0.00134,
+    -0.00449,
+    -0.00477
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00581
+  },
+  "G2": {
+   "normal": {
+    "n": 7257,
+    "events": 882,
+    "win_rate": 0.3442,
+    "mean": -0.00292,
+    "median": -0.00856,
+    "ci95": [
+     -0.00439,
+     -0.0015
+    ],
+    "ci_bonferroni": [
+     -0.00524,
+     -0.00046
+    ],
+    "profit_factor": 0.86,
+    "max_drawdown_daily_mean_sum": -2.4567,
+    "worst": -1.0995,
+    "p05": -0.08596,
+    "p01": -0.17199,
+    "mean_mae": -0.03587,
+    "mean_hours_held": 11.3,
+    "per_month": 249.9,
+    "ambiguous_share": 0.0659
+   },
+   "adverse": {
+    "n": 6487,
+    "events": 881,
+    "win_rate": 0.3413,
+    "mean": -0.0041,
+    "median": -0.01115,
+    "ci95": [
+     -0.00581,
+     -0.00236
+    ],
+    "ci_bonferroni": [
+     -0.0069,
+     -0.00128
+    ],
+    "profit_factor": 0.835,
+    "max_drawdown_daily_mean_sum": -3.7272,
+    "worst": -1.55739,
+    "p05": -0.09721,
+    "p01": -0.19556,
+    "mean_mae": -0.0404,
+    "mean_hours_held": 14.2,
+    "per_month": 223.6,
+    "ambiguous_share": 0.0469
+   },
+   "fees_doubled": {
+    "n": 7257,
+    "events": 882,
+    "win_rate": 0.3423,
+    "mean": -0.00392,
+    "median": -0.00956,
+    "ci95": [
+     -0.00539,
+     -0.0025
+    ],
+    "ci_bonferroni": [
+     -0.00539,
+     -0.0025
+    ],
+    "profit_factor": 0.818,
+    "max_drawdown_daily_mean_sum": -3.3347,
+    "worst": -1.1005,
+    "p05": -0.08696,
+    "p01": -0.17299,
+    "mean_mae": -0.03587,
+    "mean_hours_held": 11.3,
+    "per_month": 249.9,
+    "ambiguous_share": 0.0659
+   },
+   "gross_mean": -0.00222,
+   "folds_beating_G2": "0 of 10",
+   "fold_means": [
+    -0.00141,
+    -0.0037,
+    -0.00179,
+    0.00076,
+    -0.00415,
+    -0.00446,
+    -0.00144,
+    -0.00239,
+    -0.00683,
+    -0.00436
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00581
+  },
+  "G3": {
+   "normal": {
+    "n": 5039,
+    "events": 879,
+    "win_rate": 0.3517,
+    "mean": -0.00314,
+    "median": -0.00868,
+    "ci95": [
+     -0.00502,
+     -0.00126
+    ],
+    "ci_bonferroni": [
+     -0.00633,
+     0.0003
+    ],
+    "profit_factor": 0.862,
+    "max_drawdown_daily_mean_sum": -1.8885,
+    "worst": -1.0995,
+    "p05": -0.09433,
+    "p01": -0.18623,
+    "mean_mae": -0.03849,
+    "mean_hours_held": 13.1,
+    "per_month": 173.5,
+    "ambiguous_share": 0.0611
+   },
+   "adverse": {
+    "n": 4517,
+    "events": 876,
+    "win_rate": 0.3516,
+    "mean": -0.00379,
+    "median": -0.0114,
+    "ci95": [
+     -0.00611,
+     -0.00154
+    ],
+    "ci_bonferroni": [
+     -0.00767,
+     -0.0001
+    ],
+    "profit_factor": 0.857,
+    "max_drawdown_daily_mean_sum": -2.9486,
+    "worst": -1.55739,
+    "p05": -0.1052,
+    "p01": -0.19882,
+    "mean_mae": -0.04285,
+    "mean_hours_held": 16.0,
+    "per_month": 155.7,
+    "ambiguous_share": 0.0412
+   },
+   "fees_doubled": {
+    "n": 5039,
+    "events": 879,
+    "win_rate": 0.3499,
+    "mean": -0.00414,
+    "median": -0.00968,
+    "ci95": [
+     -0.00602,
+     -0.00226
+    ],
+    "ci_bonferroni": [
+     -0.00602,
+     -0.00226
+    ],
+    "profit_factor": 0.823,
+    "max_drawdown_daily_mean_sum": -2.7591,
+    "worst": -1.1005,
+    "p05": -0.09533,
+    "p01": -0.18723,
+    "mean_mae": -0.03849,
+    "mean_hours_held": 13.1,
+    "per_month": 173.5,
+    "ambiguous_share": 0.0611
+   },
+   "gross_mean": -0.00254,
+   "folds_beating_G2": "6 of 10",
+   "fold_means": [
+    -0.00099,
+    -0.00396,
+    0.0002,
+    0.00245,
+    -0.00354,
+    -0.00944,
+    -0.00159,
+    -0.00222,
+    -0.00657,
+    -0.00648
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00611
+  },
+  "G4": {
+   "normal": {
+    "n": 6453,
+    "events": 880,
+    "win_rate": 0.3505,
+    "mean": -0.003,
+    "median": -0.00946,
+    "ci95": [
+     -0.00422,
+     -0.00175
+    ],
+    "ci_bonferroni": [
+     -0.00494,
+     -0.00082
+    ],
+    "profit_factor": 0.848,
+    "max_drawdown_daily_mean_sum": -2.2972,
+    "worst": -0.27563,
+    "p05": -0.08119,
+    "p01": -0.15176,
+    "mean_mae": -0.03357,
+    "mean_hours_held": 10.9,
+    "per_month": 222.5,
+    "ambiguous_share": 0.0423
+   },
+   "adverse": {
+    "n": 5834,
+    "events": 879,
+    "win_rate": 0.3375,
+    "mean": -0.00422,
+    "median": -0.01171,
+    "ci95": [
+     -0.00577,
+     -0.00267
+    ],
+    "ci_bonferroni": [
+     -0.00667,
+     -0.00152
+    ],
+    "profit_factor": 0.818,
+    "max_drawdown_daily_mean_sum": -4.2646,
+    "worst": -0.5532,
+    "p05": -0.09027,
+    "p01": -0.16414,
+    "mean_mae": -0.03772,
+    "mean_hours_held": 13.7,
+    "per_month": 201.1,
+    "ambiguous_share": 0.0451
+   },
+   "fees_doubled": {
+    "n": 6453,
+    "events": 880,
+    "win_rate": 0.3499,
+    "mean": -0.004,
+    "median": -0.01046,
+    "ci95": [
+     -0.00522,
+     -0.00275
+    ],
+    "ci_bonferroni": [
+     -0.00522,
+     -0.00275
+    ],
+    "profit_factor": 0.804,
+    "max_drawdown_daily_mean_sum": -3.1732,
+    "worst": -0.27663,
+    "p05": -0.08219,
+    "p01": -0.15276,
+    "mean_mae": -0.03357,
+    "mean_hours_held": 10.9,
+    "per_month": 222.5,
+    "ambiguous_share": 0.0423
+   },
+   "gross_mean": -0.00235,
+   "folds_beating_G2": "5 of 10",
+   "fold_means": [
+    -0.00055,
+    -0.00423,
+    -0.00132,
+    0.00017,
+    -0.00405,
+    -0.00812,
+    -0.00357,
+    0.00093,
+    -0.00274,
+    -0.00509
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00577
+  }
+ },
+ "models": {
+  "model:random": {
+   "normal": {
+    "n": 704,
+    "events": 476,
+    "win_rate": 0.3295,
+    "mean": -0.0044,
+    "median": -0.0097,
+    "ci95": [
+     -0.01001,
+     0.00097
+    ],
+    "ci_bonferroni": [
+     -0.01313,
+     0.00453
+    ],
+    "profit_factor": 0.813,
+    "max_drawdown_daily_mean_sum": -2.8442,
+    "worst": -0.50404,
+    "p05": -0.09169,
+    "p01": -0.20501,
+    "mean_mae": -0.03806,
+    "mean_hours_held": 11.5,
+    "per_month": 24.4,
+    "ambiguous_share": 0.0795
+   },
+   "adverse": {
+    "n": 632,
+    "events": 446,
+    "win_rate": 0.3465,
+    "mean": -0.00642,
+    "median": -0.01209,
+    "ci95": [
+     -0.0129,
+     0.00034
+    ],
+    "ci_bonferroni": [
+     -0.01918,
+     0.00416
+    ],
+    "profit_factor": 0.775,
+    "max_drawdown_daily_mean_sum": -3.4498,
+    "worst": -0.54893,
+    "p05": -0.11991,
+    "p01": -0.25705,
+    "mean_mae": -0.04543,
+    "mean_hours_held": 14.4,
+    "per_month": 22.0,
+    "ambiguous_share": 0.0316
+   },
+   "fees_doubled": {
+    "n": 704,
+    "events": 476,
+    "win_rate": 0.3267,
+    "mean": -0.0054,
+    "median": -0.0107,
+    "ci95": [
+     -0.01101,
+     -3e-05
+    ],
+    "ci_bonferroni": [
+     -0.01101,
+     -3e-05
+    ],
+    "profit_factor": 0.776,
+    "max_drawdown_daily_mean_sum": -3.2585,
+    "worst": -0.50504,
+    "p05": -0.09269,
+    "p01": -0.20601,
+    "mean_mae": -0.03806,
+    "mean_hours_held": 11.5,
+    "per_month": 24.4,
+    "ambiguous_share": 0.0795
+   },
+   "gross_mean": -0.00384,
+   "folds_beating_G2": "3 of 10",
+   "fold_means": [
+    -0.00329,
+    -0.01201,
+    0.01171,
+    0.00338,
+    -0.00435,
+    -0.01006,
+    -0.00451,
+    -0.00271,
+    -0.01677,
+    -0.00053
+   ],
+   "success": false,
+   "primary_low_adverse": -0.0129
+  },
+  "model:rule_phase4": {
+   "normal": {
+    "n": 658,
+    "events": 446,
+    "win_rate": 0.3632,
+    "mean": -0.00189,
+    "median": -0.0103,
+    "ci95": [
+     -0.00668,
+     0.00315
+    ],
+    "ci_bonferroni": [
+     -0.01012,
+     0.00701
+    ],
+    "profit_factor": 0.916,
+    "max_drawdown_daily_mean_sum": -1.5585,
+    "worst": -0.22702,
+    "p05": -0.09082,
+    "p01": -0.16348,
+    "mean_mae": -0.03768,
+    "mean_hours_held": 13.4,
+    "per_month": 22.9,
+    "ambiguous_share": 0.035
+   },
+   "adverse": {
+    "n": 605,
+    "events": 425,
+    "win_rate": 0.3554,
+    "mean": -0.00146,
+    "median": -0.01219,
+    "ci95": [
+     -0.00748,
+     0.00471
+    ],
+    "ci_bonferroni": [
+     -0.01226,
+     0.01054
+    ],
+    "profit_factor": 0.942,
+    "max_drawdown_daily_mean_sum": -2.2016,
+    "worst": -0.31229,
+    "p05": -0.09867,
+    "p01": -0.18194,
+    "mean_mae": -0.04156,
+    "mean_hours_held": 15.7,
+    "per_month": 21.1,
+    "ambiguous_share": 0.0347
+   },
+   "fees_doubled": {
+    "n": 658,
+    "events": 446,
+    "win_rate": 0.3617,
+    "mean": -0.00289,
+    "median": -0.0113,
+    "ci95": [
+     -0.00768,
+     0.00215
+    ],
+    "ci_bonferroni": [
+     -0.00768,
+     0.00215
+    ],
+    "profit_factor": 0.875,
+    "max_drawdown_daily_mean_sum": -1.7529,
+    "worst": -0.22802,
+    "p05": -0.09182,
+    "p01": -0.16448,
+    "mean_mae": -0.03768,
+    "mean_hours_held": 13.4,
+    "per_month": 22.9,
+    "ambiguous_share": 0.035
+   },
+   "gross_mean": -0.00127,
+   "folds_beating_G2": "5 of 10",
+   "fold_means": [
+    0.00054,
+    -0.01099,
+    0.01198,
+    -0.0021,
+    3e-05,
+    -0.00997,
+    0.00327,
+    -0.00498,
+    -0.00455,
+    -0.0079
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00748
+  },
+  "model:rule_independent": {
+   "normal": {
+    "n": 736,
+    "events": 474,
+    "win_rate": 0.3383,
+    "mean": -0.00476,
+    "median": -0.0124,
+    "ci95": [
+     -0.01183,
+     0.00264
+    ],
+    "ci_bonferroni": [
+     -0.01652,
+     0.00887
+    ],
+    "profit_factor": 0.855,
+    "max_drawdown_daily_mean_sum": -3.5777,
+    "worst": -0.37793,
+    "p05": -0.13833,
+    "p01": -0.22893,
+    "mean_mae": -0.05391,
+    "mean_hours_held": 21.2,
+    "per_month": 25.6,
+    "ambiguous_share": 0.0489
+   },
+   "adverse": {
+    "n": 677,
+    "events": 453,
+    "win_rate": 0.3752,
+    "mean": -0.00334,
+    "median": -0.01686,
+    "ci95": [
+     -0.01112,
+     0.00447
+    ],
+    "ci_bonferroni": [
+     -0.01865,
+     0.00925
+    ],
+    "profit_factor": 0.904,
+    "max_drawdown_daily_mean_sum": -3.424,
+    "worst": -0.37779,
+    "p05": -0.13617,
+    "p01": -0.23827,
+    "mean_mae": -0.05638,
+    "mean_hours_held": 24.0,
+    "per_month": 23.5,
+    "ambiguous_share": 0.0148
+   },
+   "fees_doubled": {
+    "n": 736,
+    "events": 474,
+    "win_rate": 0.3383,
+    "mean": -0.00576,
+    "median": -0.0134,
+    "ci95": [
+     -0.01283,
+     0.00164
+    ],
+    "ci_bonferroni": [
+     -0.01283,
+     0.00164
+    ],
+    "profit_factor": 0.829,
+    "max_drawdown_daily_mean_sum": -3.8687,
+    "worst": -0.37893,
+    "p05": -0.13933,
+    "p01": -0.22993,
+    "mean_mae": -0.05391,
+    "mean_hours_held": 21.2,
+    "per_month": 25.6,
+    "ambiguous_share": 0.0489
+   },
+   "gross_mean": -0.0052,
+   "folds_beating_G2": "3 of 10",
+   "fold_means": [
+    -0.00044,
+    -0.01126,
+    0.01321,
+    -0.00059,
+    -0.00485,
+    -0.01501,
+    0.01731,
+    -0.01904,
+    -0.0117,
+    -0.03134
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01112
+  },
+  "model:logreg": {
+   "normal": {
+    "n": 831,
+    "events": 483,
+    "win_rate": 0.438,
+    "mean": 0.00431,
+    "median": -0.01214,
+    "ci95": [
+     -0.00565,
+     0.01403
+    ],
+    "ci_bonferroni": [
+     -0.0115,
+     0.02075
+    ],
+    "profit_factor": 1.092,
+    "max_drawdown_daily_mean_sum": -2.1246,
+    "worst": -1.0995,
+    "p05": -0.18279,
+    "p01": -0.33005,
+    "mean_mae": -0.08086,
+    "mean_hours_held": 32.9,
+    "per_month": 28.7,
+    "ambiguous_share": 0.0084
+   },
+   "adverse": {
+    "n": 805,
+    "events": 478,
+    "win_rate": 0.4348,
+    "mean": 0.00294,
+    "median": -0.01384,
+    "ci95": [
+     -0.00791,
+     0.01386
+    ],
+    "ci_bonferroni": [
+     -0.01621,
+     0.02178
+    ],
+    "profit_factor": 1.06,
+    "max_drawdown_daily_mean_sum": -1.9305,
+    "worst": -1.55739,
+    "p05": -0.18902,
+    "p01": -0.33458,
+    "mean_mae": -0.08374,
+    "mean_hours_held": 34.8,
+    "per_month": 27.8,
+    "ambiguous_share": 0.0149
+   },
+   "fees_doubled": {
+    "n": 831,
+    "events": 483,
+    "win_rate": 0.4356,
+    "mean": 0.00331,
+    "median": -0.01314,
+    "ci95": [
+     -0.00665,
+     0.01303
+    ],
+    "ci_bonferroni": [
+     -0.00665,
+     0.01303
+    ],
+    "profit_factor": 1.07,
+    "max_drawdown_daily_mean_sum": -2.2066,
+    "worst": -1.1005,
+    "p05": -0.18379,
+    "p01": -0.33105,
+    "mean_mae": -0.08086,
+    "mean_hours_held": 32.9,
+    "per_month": 28.7,
+    "ambiguous_share": 0.0084
+   },
+   "gross_mean": 0.00366,
+   "folds_beating_G2": "9 of 10",
+   "fold_means": [
+    -0.00093,
+    -0.00153,
+    0.01488,
+    0.01887,
+    0.00446,
+    -0.00089,
+    -0.00107,
+    0.00553,
+    0.00206,
+    -0.03083
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00791
+  },
+  "model:ridge": {
+   "normal": {
+    "n": 875,
+    "events": 494,
+    "win_rate": 0.4457,
+    "mean": 0.00605,
+    "median": -0.01575,
+    "ci95": [
+     -0.00391,
+     0.0155
+    ],
+    "ci_bonferroni": [
+     -0.01532,
+     0.02281
+    ],
+    "profit_factor": 1.118,
+    "max_drawdown_daily_mean_sum": -2.0938,
+    "worst": -1.0995,
+    "p05": -0.1857,
+    "p01": -0.30547,
+    "mean_mae": -0.08888,
+    "mean_hours_held": 35.8,
+    "per_month": 30.2,
+    "ambiguous_share": 0.0057
+   },
+   "adverse": {
+    "n": 854,
+    "events": 489,
+    "win_rate": 0.4403,
+    "mean": 0.00465,
+    "median": -0.01755,
+    "ci95": [
+     -0.00616,
+     0.01513
+    ],
+    "ci_bonferroni": [
+     -0.01243,
+     0.02178
+    ],
+    "profit_factor": 1.089,
+    "max_drawdown_daily_mean_sum": -2.351,
+    "worst": -1.55739,
+    "p05": -0.19141,
+    "p01": -0.3295,
+    "mean_mae": -0.09119,
+    "mean_hours_held": 37.8,
+    "per_month": 29.5,
+    "ambiguous_share": 0.0094
+   },
+   "fees_doubled": {
+    "n": 875,
+    "events": 494,
+    "win_rate": 0.4434,
+    "mean": 0.00505,
+    "median": -0.01675,
+    "ci95": [
+     -0.00491,
+     0.0145
+    ],
+    "ci_bonferroni": [
+     -0.00491,
+     0.0145
+    ],
+    "profit_factor": 1.097,
+    "max_drawdown_daily_mean_sum": -2.1278,
+    "worst": -1.1005,
+    "p05": -0.1867,
+    "p01": -0.30647,
+    "mean_mae": -0.08888,
+    "mean_hours_held": 35.8,
+    "per_month": 30.2,
+    "ambiguous_share": 0.0057
+   },
+   "gross_mean": 0.00548,
+   "folds_beating_G2": "7 of 10",
+   "fold_means": [
+    -4e-05,
+    0.0041,
+    0.01543,
+    0.01798,
+    0.00473,
+    0.00735,
+    0.01779,
+    -0.00436,
+    -0.00781,
+    -0.03356
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00616
+  },
+  "model:tree": {
+   "normal": {
+    "n": 1950,
+    "events": 697,
+    "win_rate": 0.3867,
+    "mean": -0.00325,
+    "median": -0.02135,
+    "ci95": [
+     -0.00755,
+     0.00107
+    ],
+    "ci_bonferroni": [
+     -0.01114,
+     0.00518
+    ],
+    "profit_factor": 0.913,
+    "max_drawdown_daily_mean_sum": -2.5371,
+    "worst": -1.0995,
+    "p05": -0.14154,
+    "p01": -0.2261,
+    "mean_mae": -0.06155,
+    "mean_hours_held": 20.9,
+    "per_month": 67.2,
+    "ambiguous_share": 0.0072
+   },
+   "adverse": {
+    "n": 1862,
+    "events": 692,
+    "win_rate": 0.3878,
+    "mean": -0.00349,
+    "median": -0.02099,
+    "ci95": [
+     -0.00832,
+     0.00141
+    ],
+    "ci_bonferroni": [
+     -0.01202,
+     0.0046
+    ],
+    "profit_factor": 0.91,
+    "max_drawdown_daily_mean_sum": -2.8496,
+    "worst": -1.55739,
+    "p05": -0.14467,
+    "p01": -0.24899,
+    "mean_mae": -0.06388,
+    "mean_hours_held": 23.7,
+    "per_month": 64.2,
+    "ambiguous_share": 0.0188
+   },
+   "fees_doubled": {
+    "n": 1950,
+    "events": 697,
+    "win_rate": 0.3851,
+    "mean": -0.00425,
+    "median": -0.02235,
+    "ci95": [
+     -0.00855,
+     7e-05
+    ],
+    "ci_bonferroni": [
+     -0.00855,
+     7e-05
+    ],
+    "profit_factor": 0.888,
+    "max_drawdown_daily_mean_sum": -2.8611,
+    "worst": -1.1005,
+    "p05": -0.14254,
+    "p01": -0.2271,
+    "mean_mae": -0.06155,
+    "mean_hours_held": 20.9,
+    "per_month": 67.2,
+    "ambiguous_share": 0.0072
+   },
+   "gross_mean": -0.00333,
+   "folds_beating_G2": "3 of 10",
+   "fold_means": [
+    -0.00302,
+    -0.00319,
+    -0.00442,
+    0.00568,
+    0.0012,
+    -0.0048,
+    -0.00174,
+    -0.00274,
+    -0.01993,
+    -0.02682
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00832
+  },
+  "model:random_forest": {
+   "normal": {
+    "n": 744,
+    "events": 454,
+    "win_rate": 0.3965,
+    "mean": -0.00072,
+    "median": -0.02143,
+    "ci95": [
+     -0.00985,
+     0.00862
+    ],
+    "ci_bonferroni": [
+     -0.01548,
+     0.01707
+    ],
+    "profit_factor": 0.984,
+    "max_drawdown_daily_mean_sum": -1.7184,
+    "worst": -0.37793,
+    "p05": -0.16897,
+    "p01": -0.2697,
+    "mean_mae": -0.07565,
+    "mean_hours_held": 27.0,
+    "per_month": 25.6,
+    "ambiguous_share": 0.0081
+   },
+   "adverse": {
+    "n": 718,
+    "events": 445,
+    "win_rate": 0.4081,
+    "mean": 0.00406,
+    "median": -0.02086,
+    "ci95": [
+     -0.00637,
+     0.01455
+    ],
+    "ci_bonferroni": [
+     -0.01319,
+     0.02269
+    ],
+    "profit_factor": 1.091,
+    "max_drawdown_daily_mean_sum": -1.7704,
+    "worst": -0.39398,
+    "p05": -0.18586,
+    "p01": -0.26076,
+    "mean_mae": -0.07506,
+    "mean_hours_held": 28.6,
+    "per_month": 24.8,
+    "ambiguous_share": 0.0125
+   },
+   "fees_doubled": {
+    "n": 744,
+    "events": 454,
+    "win_rate": 0.3952,
+    "mean": -0.00172,
+    "median": -0.02243,
+    "ci95": [
+     -0.01085,
+     0.00762
+    ],
+    "ci_bonferroni": [
+     -0.01085,
+     0.00762
+    ],
+    "profit_factor": 0.962,
+    "max_drawdown_daily_mean_sum": -1.8259,
+    "worst": -0.37893,
+    "p05": -0.16997,
+    "p01": -0.2707,
+    "mean_mae": -0.07565,
+    "mean_hours_held": 27.0,
+    "per_month": 25.6,
+    "ambiguous_share": 0.0081
+   },
+   "gross_mean": -0.00189,
+   "folds_beating_G2": "6 of 10",
+   "fold_means": [
+    0.00191,
+    -0.0043,
+    0.01332,
+    0.00819,
+    0.01208,
+    -0.01353,
+    0.00835,
+    -0.00918,
+    -0.00576,
+    -0.03138
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00637
+  },
+  "model:hist_gb": {
+   "normal": {
+    "n": 713,
+    "events": 454,
+    "win_rate": 0.4053,
+    "mean": 0.0006,
+    "median": -0.01637,
+    "ci95": [
+     -0.00929,
+     0.01051
+    ],
+    "ci_bonferroni": [
+     -0.01882,
+     0.01723
+    ],
+    "profit_factor": 1.014,
+    "max_drawdown_daily_mean_sum": -2.4491,
+    "worst": -1.0995,
+    "p05": -0.16817,
+    "p01": -0.27557,
+    "mean_mae": -0.07065,
+    "mean_hours_held": 26.8,
+    "per_month": 24.6,
+    "ambiguous_share": 0.0098
+   },
+   "adverse": {
+    "n": 690,
+    "events": 447,
+    "win_rate": 0.4174,
+    "mean": 0.00181,
+    "median": -0.01492,
+    "ci95": [
+     -0.00983,
+     0.01225
+    ],
+    "ci_bonferroni": [
+     -0.01768,
+     0.02087
+    ],
+    "profit_factor": 1.041,
+    "max_drawdown_daily_mean_sum": -2.5468,
+    "worst": -1.55739,
+    "p05": -0.16952,
+    "p01": -0.28865,
+    "mean_mae": -0.07367,
+    "mean_hours_held": 29.6,
+    "per_month": 23.8,
+    "ambiguous_share": 0.013
+   },
+   "fees_doubled": {
+    "n": 713,
+    "events": 454,
+    "win_rate": 0.4011,
+    "mean": -0.0004,
+    "median": -0.01737,
+    "ci95": [
+     -0.01029,
+     0.00951
+    ],
+    "ci_bonferroni": [
+     -0.01029,
+     0.00951
+    ],
+    "profit_factor": 0.991,
+    "max_drawdown_daily_mean_sum": -2.7471,
+    "worst": -1.1005,
+    "p05": -0.16917,
+    "p01": -0.27657,
+    "mean_mae": -0.07065,
+    "mean_hours_held": 26.8,
+    "per_month": 24.6,
+    "ambiguous_share": 0.0098
+   },
+   "gross_mean": 0.00035,
+   "folds_beating_G2": "7 of 10",
+   "fold_means": [
+    0.00651,
+    0.00056,
+    0.00915,
+    0.01162,
+    -0.00695,
+    0.00029,
+    0.00176,
+    -0.00443,
+    0.00864,
+    -0.03957
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00983
+  },
+  "model:lightgbm": {
+   "normal": {
+    "n": 711,
+    "events": 454,
+    "win_rate": 0.4149,
+    "mean": 0.00164,
+    "median": -0.01612,
+    "ci95": [
+     -0.00586,
+     0.00945
+    ],
+    "ci_bonferroni": [
+     -0.01228,
+     0.01486
+    ],
+    "profit_factor": 1.048,
+    "max_drawdown_daily_mean_sum": -1.9288,
+    "worst": -0.84419,
+    "p05": -0.12196,
+    "p01": -0.23338,
+    "mean_mae": -0.06006,
+    "mean_hours_held": 24.8,
+    "per_month": 24.6,
+    "ambiguous_share": 0.007
+   },
+   "adverse": {
+    "n": 694,
+    "events": 447,
+    "win_rate": 0.402,
+    "mean": 0.00364,
+    "median": -0.01583,
+    "ci95": [
+     -0.00462,
+     0.01216
+    ],
+    "ci_bonferroni": [
+     -0.01074,
+     0.01819
+    ],
+    "profit_factor": 1.106,
+    "max_drawdown_daily_mean_sum": -1.3551,
+    "worst": -0.80626,
+    "p05": -0.12681,
+    "p01": -0.24909,
+    "mean_mae": -0.06125,
+    "mean_hours_held": 26.0,
+    "per_month": 24.0,
+    "ambiguous_share": 0.0173
+   },
+   "fees_doubled": {
+    "n": 711,
+    "events": 454,
+    "win_rate": 0.4121,
+    "mean": 0.00064,
+    "median": -0.01712,
+    "ci95": [
+     -0.00686,
+     0.00845
+    ],
+    "ci_bonferroni": [
+     -0.00686,
+     0.00845
+    ],
+    "profit_factor": 1.018,
+    "max_drawdown_daily_mean_sum": -2.0488,
+    "worst": -0.84519,
+    "p05": -0.12296,
+    "p01": -0.23438,
+    "mean_mae": -0.06006,
+    "mean_hours_held": 24.8,
+    "per_month": 24.6,
+    "ambiguous_share": 0.007
+   },
+   "gross_mean": 0.00206,
+   "folds_beating_G2": "7 of 10",
+   "fold_means": [
+    0.00406,
+    0.00088,
+    -0.00425,
+    0.00367,
+    0.00828,
+    0.00695,
+    0.00173,
+    -0.00557,
+    -0.0037,
+    -0.02348
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00462
+  },
+  "model:lightgbm_rank": {
+   "normal": {
+    "n": 809,
+    "events": 468,
+    "win_rate": 0.3931,
+    "mean": -0.00073,
+    "median": -0.03237,
+    "ci95": [
+     -0.00621,
+     0.00503
+    ],
+    "ci_bonferroni": [
+     -0.0099,
+     0.00982
+    ],
+    "profit_factor": 0.978,
+    "max_drawdown_daily_mean_sum": -2.0294,
+    "worst": -0.28393,
+    "p05": -0.09693,
+    "p01": -0.14104,
+    "mean_mae": -0.05801,
+    "mean_hours_held": 19.1,
+    "per_month": 28.1,
+    "ambiguous_share": 0.0099
+   },
+   "adverse": {
+    "n": 785,
+    "events": 460,
+    "win_rate": 0.3847,
+    "mean": -0.0002,
+    "median": -0.03002,
+    "ci95": [
+     -0.00719,
+     0.00712
+    ],
+    "ci_bonferroni": [
+     -0.01156,
+     0.01246
+    ],
+    "profit_factor": 0.994,
+    "max_drawdown_daily_mean_sum": -2.2416,
+    "worst": -0.39398,
+    "p05": -0.1152,
+    "p01": -0.17203,
+    "mean_mae": -0.05999,
+    "mean_hours_held": 20.8,
+    "per_month": 27.3,
+    "ambiguous_share": 0.014
+   },
+   "fees_doubled": {
+    "n": 809,
+    "events": 468,
+    "win_rate": 0.3931,
+    "mean": -0.00173,
+    "median": -0.03337,
+    "ci95": [
+     -0.00721,
+     0.00403
+    ],
+    "ci_bonferroni": [
+     -0.00721,
+     0.00403
+    ],
+    "profit_factor": 0.949,
+    "max_drawdown_daily_mean_sum": -2.2414,
+    "worst": -0.28493,
+    "p05": -0.09793,
+    "p01": -0.14204,
+    "mean_mae": -0.05801,
+    "mean_hours_held": 19.1,
+    "per_month": 28.1,
+    "ambiguous_share": 0.0099
+   },
+   "gross_mean": -0.0013,
+   "folds_beating_G2": "8 of 10",
+   "fold_means": [
+    0.00749,
+    -0.00873,
+    0.00877,
+    0.00255,
+    -0.0018,
+    0.00142,
+    -0.01332,
+    -0.00214,
+    0.00483,
+    0.0018
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00719
+  }
+ },
+ "abstention": {
+  "abstain:random": {
+   "normal": {
+    "n": 278,
+    "events": 194,
+    "win_rate": 0.3633,
+    "mean": -0.00383,
+    "median": -0.00875,
+    "ci95": [
+     -0.01319,
+     0.00532
+    ],
+    "ci_bonferroni": [
+     -0.01984,
+     0.01259
+    ],
+    "profit_factor": 0.859,
+    "max_drawdown_daily_mean_sum": -1.4129,
+    "worst": -0.37793,
+    "p05": -0.12211,
+    "p01": -0.23642,
+    "mean_mae": -0.04475,
+    "mean_hours_held": 13.1,
+    "per_month": 18.6,
+    "ambiguous_share": 0.0827
+   },
+   "adverse": {
+    "n": 255,
+    "events": 184,
+    "win_rate": 0.3647,
+    "mean": -0.00693,
+    "median": -0.01268,
+    "ci95": [
+     -0.01776,
+     0.00407
+    ],
+    "ci_bonferroni": [
+     -0.02617,
+     0.01087
+    ],
+    "profit_factor": 0.783,
+    "max_drawdown_daily_mean_sum": -1.7621,
+    "worst": -0.37779,
+    "p05": -0.14046,
+    "p01": -0.26356,
+    "mean_mae": -0.05295,
+    "mean_hours_held": 15.7,
+    "per_month": 17.1,
+    "ambiguous_share": 0.0314
+   },
+   "fees_doubled": {
+    "n": 278,
+    "events": 194,
+    "win_rate": 0.3597,
+    "mean": -0.00483,
+    "median": -0.00975,
+    "ci95": [
+     -0.01419,
+     0.00432
+    ],
+    "ci_bonferroni": [
+     -0.01419,
+     0.00432
+    ],
+    "profit_factor": 0.826,
+    "max_drawdown_daily_mean_sum": -1.5769,
+    "worst": -0.37893,
+    "p05": -0.12311,
+    "p01": -0.23742,
+    "mean_mae": -0.04475,
+    "mean_hours_held": 13.1,
+    "per_month": 18.6,
+    "ambiguous_share": 0.0827
+   },
+   "gross_mean": -0.00336,
+   "folds_beating_G2": "1 of 4",
+   "fold_means": [
+    null,
+    null,
+    null,
+    0.00338,
+    null,
+    -0.01006,
+    -0.00451,
+    -0.00271,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01776
+  },
+  "abstain:rule_phase4": {
+   "normal": {
+    "n": 159,
+    "events": 99,
+    "win_rate": 0.327,
+    "mean": -0.0008,
+    "median": -0.01236,
+    "ci95": [
+     -0.01025,
+     0.00977
+    ],
+    "ci_bonferroni": [
+     -0.01688,
+     0.01878
+    ],
+    "profit_factor": 0.966,
+    "max_drawdown_daily_mean_sum": -0.5032,
+    "worst": -0.14358,
+    "p05": -0.0843,
+    "p01": -0.14006,
+    "mean_mae": -0.03858,
+    "mean_hours_held": 13.0,
+    "per_month": 27.1,
+    "ambiguous_share": 0.0314
+   },
+   "adverse": {
+    "n": 147,
+    "events": 94,
+    "win_rate": 0.2517,
+    "mean": -0.00082,
+    "median": -0.01573,
+    "ci95": [
+     -0.01486,
+     0.01575
+    ],
+    "ci_bonferroni": [
+     -0.02346,
+     0.03335
+    ],
+    "profit_factor": 0.969,
+    "max_drawdown_daily_mean_sum": -0.7993,
+    "worst": -0.18226,
+    "p05": -0.09393,
+    "p01": -0.12824,
+    "mean_mae": -0.04557,
+    "mean_hours_held": 15.3,
+    "per_month": 25.1,
+    "ambiguous_share": 0.0272
+   },
+   "fees_doubled": {
+    "n": 159,
+    "events": 99,
+    "win_rate": 0.327,
+    "mean": -0.0018,
+    "median": -0.01336,
+    "ci95": [
+     -0.01125,
+     0.00877
+    ],
+    "ci_bonferroni": [
+     -0.01125,
+     0.00877
+    ],
+    "profit_factor": 0.925,
+    "max_drawdown_daily_mean_sum": -0.5402,
+    "worst": -0.14458,
+    "p05": -0.0853,
+    "p01": -0.14106,
+    "mean_mae": -0.03858,
+    "mean_hours_held": 13.0,
+    "per_month": 27.1,
+    "ambiguous_share": 0.0314
+   },
+   "gross_mean": -0.00032,
+   "folds_beating_G2": "1 of 2",
+   "fold_means": [
+    null,
+    null,
+    null,
+    -0.0021,
+    3e-05,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01486
+  },
+  "abstain:rule_independent": {
+   "normal": {
+    "n": 359,
+    "events": 223,
+    "win_rate": 0.3064,
+    "mean": -0.00854,
+    "median": -0.01462,
+    "ci95": [
+     -0.01874,
+     0.00228
+    ],
+    "ci_bonferroni": [
+     -0.02682,
+     0.01069
+    ],
+    "profit_factor": 0.754,
+    "max_drawdown_daily_mean_sum": -3.0358,
+    "worst": -0.28393,
+    "p05": -0.13804,
+    "p01": -0.22971,
+    "mean_mae": -0.05666,
+    "mean_hours_held": 21.3,
+    "per_month": 17.1,
+    "ambiguous_share": 0.0613
+   },
+   "adverse": {
+    "n": 330,
+    "events": 216,
+    "win_rate": 0.3667,
+    "mean": -0.00541,
+    "median": -0.01805,
+    "ci95": [
+     -0.01649,
+     0.00549
+    ],
+    "ci_bonferroni": [
+     -0.02295,
+     0.01677
+    ],
+    "profit_factor": 0.851,
+    "max_drawdown_daily_mean_sum": -2.6069,
+    "worst": -0.32352,
+    "p05": -0.13348,
+    "p01": -0.26903,
+    "mean_mae": -0.05881,
+    "mean_hours_held": 24.2,
+    "per_month": 15.8,
+    "ambiguous_share": 0.0242
+   },
+   "fees_doubled": {
+    "n": 359,
+    "events": 223,
+    "win_rate": 0.3064,
+    "mean": -0.00954,
+    "median": -0.01562,
+    "ci95": [
+     -0.01974,
+     0.00128
+    ],
+    "ci_bonferroni": [
+     -0.01974,
+     0.00128
+    ],
+    "profit_factor": 0.731,
+    "max_drawdown_daily_mean_sum": -3.2348,
+    "worst": -0.28493,
+    "p05": -0.13904,
+    "p01": -0.23071,
+    "mean_mae": -0.05666,
+    "mean_hours_held": 21.3,
+    "per_month": 17.1,
+    "ambiguous_share": 0.0613
+   },
+   "gross_mean": -0.0081,
+   "folds_beating_G2": "0 of 4",
+   "fold_means": [
+    null,
+    -0.01126,
+    null,
+    -0.00059,
+    -0.00485,
+    null,
+    null,
+    -0.01904,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01649
+  },
+  "abstain:logreg": {
+   "normal": {
+    "n": 453,
+    "events": 250,
+    "win_rate": 0.4481,
+    "mean": 0.00629,
+    "median": -0.01166,
+    "ci95": [
+     -0.00568,
+     0.01813
+    ],
+    "ci_bonferroni": [
+     -0.01464,
+     0.02665
+    ],
+    "profit_factor": 1.144,
+    "max_drawdown_daily_mean_sum": -0.9916,
+    "worst": -1.0995,
+    "p05": -0.16938,
+    "p01": -0.25729,
+    "mean_mae": -0.0766,
+    "mean_hours_held": 32.3,
+    "per_month": 19.0,
+    "ambiguous_share": 0.0066
+   },
+   "adverse": {
+    "n": 436,
+    "events": 247,
+    "win_rate": 0.4404,
+    "mean": 0.00275,
+    "median": -0.01397,
+    "ci95": [
+     -0.01086,
+     0.01637
+    ],
+    "ci_bonferroni": [
+     -0.01885,
+     0.0285
+    ],
+    "profit_factor": 1.059,
+    "max_drawdown_daily_mean_sum": -1.3947,
+    "worst": -1.55739,
+    "p05": -0.1662,
+    "p01": -0.32424,
+    "mean_mae": -0.0806,
+    "mean_hours_held": 34.8,
+    "per_month": 18.3,
+    "ambiguous_share": 0.0138
+   },
+   "fees_doubled": {
+    "n": 453,
+    "events": 250,
+    "win_rate": 0.4481,
+    "mean": 0.00529,
+    "median": -0.01266,
+    "ci95": [
+     -0.00668,
+     0.01713
+    ],
+    "ci_bonferroni": [
+     -0.00668,
+     0.01713
+    ],
+    "profit_factor": 1.119,
+    "max_drawdown_daily_mean_sum": -1.0196,
+    "worst": -1.1005,
+    "p05": -0.17038,
+    "p01": -0.25829,
+    "mean_mae": -0.0766,
+    "mean_hours_held": 32.3,
+    "per_month": 19.0,
+    "ambiguous_share": 0.0066
+   },
+   "gross_mean": 0.00565,
+   "folds_beating_G2": "5 of 5",
+   "fold_means": [
+    null,
+    -0.00153,
+    null,
+    0.01887,
+    0.00446,
+    null,
+    -0.00107,
+    null,
+    0.00206,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01086
+  },
+  "abstain:ridge": {
+   "normal": {
+    "n": 620,
+    "events": 349,
+    "win_rate": 0.45,
+    "mean": 0.00795,
+    "median": -0.01521,
+    "ci95": [
+     -0.00345,
+     0.01896
+    ],
+    "ci_bonferroni": [
+     -0.00998,
+     0.02549
+    ],
+    "profit_factor": 1.16,
+    "max_drawdown_daily_mean_sum": -2.0938,
+    "worst": -1.0995,
+    "p05": -0.17817,
+    "p01": -0.2753,
+    "mean_mae": -0.08835,
+    "mean_hours_held": 36.4,
+    "per_month": 26.0,
+    "ambiguous_share": 0.0065
+   },
+   "adverse": {
+    "n": 604,
+    "events": 345,
+    "win_rate": 0.447,
+    "mean": 0.00627,
+    "median": -0.01484,
+    "ci95": [
+     -0.00608,
+     0.01864
+    ],
+    "ci_bonferroni": [
+     -0.01436,
+     0.0274
+    ],
+    "profit_factor": 1.123,
+    "max_drawdown_daily_mean_sum": -1.8117,
+    "worst": -1.55739,
+    "p05": -0.18376,
+    "p01": -0.32265,
+    "mean_mae": -0.09064,
+    "mean_hours_held": 38.4,
+    "per_month": 25.4,
+    "ambiguous_share": 0.0099
+   },
+   "fees_doubled": {
+    "n": 620,
+    "events": 349,
+    "win_rate": 0.45,
+    "mean": 0.00695,
+    "median": -0.01621,
+    "ci95": [
+     -0.00445,
+     0.01796
+    ],
+    "ci_bonferroni": [
+     -0.00445,
+     0.01796
+    ],
+    "profit_factor": 1.138,
+    "max_drawdown_daily_mean_sum": -2.1278,
+    "worst": -1.1005,
+    "p05": -0.17917,
+    "p01": -0.2763,
+    "mean_mae": -0.08835,
+    "mean_hours_held": 36.4,
+    "per_month": 26.0,
+    "ambiguous_share": 0.0065
+   },
+   "gross_mean": 0.00707,
+   "folds_beating_G2": "5 of 7",
+   "fold_means": [
+    null,
+    0.0041,
+    0.01543,
+    0.01798,
+    0.00473,
+    null,
+    0.01779,
+    -0.00436,
+    -0.00781,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00608
+  },
+  "abstain:tree": {
+   "normal": {
+    "n": 535,
+    "events": 165,
+    "win_rate": 0.3589,
+    "mean": -0.00188,
+    "median": -0.02094,
+    "ci95": [
+     -0.00964,
+     0.0065
+    ],
+    "ci_bonferroni": [
+     -0.01488,
+     0.01233
+    ],
+    "profit_factor": 0.939,
+    "max_drawdown_daily_mean_sum": -0.7647,
+    "worst": -1.0995,
+    "p05": -0.09904,
+    "p01": -0.17015,
+    "mean_mae": -0.04899,
+    "mean_hours_held": 18.5,
+    "per_month": 44.6,
+    "ambiguous_share": 0.0075
+   },
+   "adverse": {
+    "n": 506,
+    "events": 164,
+    "win_rate": 0.3735,
+    "mean": -0.00054,
+    "median": -0.02089,
+    "ci95": [
+     -0.01069,
+     0.00952
+    ],
+    "ci_bonferroni": [
+     -0.01714,
+     0.01643
+    ],
+    "profit_factor": 0.983,
+    "max_drawdown_daily_mean_sum": -1.0443,
+    "worst": -1.55739,
+    "p05": -0.10245,
+    "p01": -0.16588,
+    "mean_mae": -0.05128,
+    "mean_hours_held": 21.2,
+    "per_month": 42.2,
+    "ambiguous_share": 0.0178
+   },
+   "fees_doubled": {
+    "n": 535,
+    "events": 165,
+    "win_rate": 0.3589,
+    "mean": -0.00288,
+    "median": -0.02194,
+    "ci95": [
+     -0.01064,
+     0.0055
+    ],
+    "ci_bonferroni": [
+     -0.01064,
+     0.0055
+    ],
+    "profit_factor": 0.908,
+    "max_drawdown_daily_mean_sum": -0.8067,
+    "worst": -1.1005,
+    "p05": -0.10004,
+    "p01": -0.17115,
+    "mean_mae": -0.04899,
+    "mean_hours_held": 18.5,
+    "per_month": 44.6,
+    "ambiguous_share": 0.0075
+   },
+   "gross_mean": -0.00169,
+   "folds_beating_G2": "2 of 2",
+   "fold_means": [
+    null,
+    -0.00319,
+    null,
+    null,
+    0.0012,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01069
+  },
+  "abstain:random_forest": {
+   "normal": {
+    "n": 589,
+    "events": 330,
+    "win_rate": 0.3905,
+    "mean": -0.00105,
+    "median": -0.02075,
+    "ci95": [
+     -0.01176,
+     0.00992
+    ],
+    "ci_bonferroni": [
+     -0.01928,
+     0.01757
+    ],
+    "profit_factor": 0.976,
+    "max_drawdown_daily_mean_sum": -1.7347,
+    "worst": -0.37793,
+    "p05": -0.16628,
+    "p01": -0.27275,
+    "mean_mae": -0.07348,
+    "mean_hours_held": 26.6,
+    "per_month": 24.5,
+    "ambiguous_share": 0.0068
+   },
+   "adverse": {
+    "n": 568,
+    "events": 323,
+    "win_rate": 0.412,
+    "mean": 0.00631,
+    "median": -0.01922,
+    "ci95": [
+     -0.00603,
+     0.01819
+    ],
+    "ci_bonferroni": [
+     -0.01321,
+     0.0302
+    ],
+    "profit_factor": 1.148,
+    "max_drawdown_daily_mean_sum": -1.5099,
+    "worst": -0.37779,
+    "p05": -0.16875,
+    "p01": -0.26512,
+    "mean_mae": -0.07108,
+    "mean_hours_held": 27.7,
+    "per_month": 23.7,
+    "ambiguous_share": 0.0123
+   },
+   "fees_doubled": {
+    "n": 589,
+    "events": 330,
+    "win_rate": 0.3905,
+    "mean": -0.00205,
+    "median": -0.02175,
+    "ci95": [
+     -0.01276,
+     0.00892
+    ],
+    "ci_bonferroni": [
+     -0.01276,
+     0.00892
+    ],
+    "profit_factor": 0.954,
+    "max_drawdown_daily_mean_sum": -1.8237,
+    "worst": -0.37893,
+    "p05": -0.16728,
+    "p01": -0.27375,
+    "mean_mae": -0.07348,
+    "mean_hours_held": 26.6,
+    "per_month": 24.5,
+    "ambiguous_share": 0.0068
+   },
+   "gross_mean": -0.00228,
+   "folds_beating_G2": "3 of 6",
+   "fold_means": [
+    0.00191,
+    -0.0043,
+    null,
+    0.00819,
+    0.01208,
+    -0.01353,
+    null,
+    -0.00918,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00603
+  },
+  "abstain:hist_gb": {
+   "normal": {
+    "n": 562,
+    "events": 354,
+    "win_rate": 0.4057,
+    "mean": 0.0009,
+    "median": -0.01643,
+    "ci95": [
+     -0.01069,
+     0.01258
+    ],
+    "ci_bonferroni": [
+     -0.01818,
+     0.02273
+    ],
+    "profit_factor": 1.02,
+    "max_drawdown_daily_mean_sum": -2.357,
+    "worst": -1.0995,
+    "p05": -0.16887,
+    "p01": -0.27886,
+    "mean_mae": -0.07281,
+    "mean_hours_held": 27.6,
+    "per_month": 26.9,
+    "ambiguous_share": 0.0107
+   },
+   "adverse": {
+    "n": 545,
+    "events": 348,
+    "win_rate": 0.4239,
+    "mean": 0.0035,
+    "median": -0.01493,
+    "ci95": [
+     -0.00976,
+     0.01623
+    ],
+    "ci_bonferroni": [
+     -0.01967,
+     0.02404
+    ],
+    "profit_factor": 1.078,
+    "max_drawdown_daily_mean_sum": -2.5468,
+    "worst": -1.55739,
+    "p05": -0.16999,
+    "p01": -0.27977,
+    "mean_mae": -0.07531,
+    "mean_hours_held": 29.6,
+    "per_month": 26.1,
+    "ambiguous_share": 0.0147
+   },
+   "fees_doubled": {
+    "n": 562,
+    "events": 354,
+    "win_rate": 0.4021,
+    "mean": -0.0001,
+    "median": -0.01743,
+    "ci95": [
+     -0.01169,
+     0.01158
+    ],
+    "ci_bonferroni": [
+     -0.01169,
+     0.01158
+    ],
+    "profit_factor": 0.998,
+    "max_drawdown_daily_mean_sum": -2.469,
+    "worst": -1.1005,
+    "p05": -0.16987,
+    "p01": -0.27986,
+    "mean_mae": -0.07281,
+    "mean_hours_held": 27.6,
+    "per_month": 26.9,
+    "ambiguous_share": 0.0107
+   },
+   "gross_mean": 0.00038,
+   "folds_beating_G2": "5 of 7",
+   "fold_means": [
+    null,
+    0.00056,
+    0.00915,
+    0.01162,
+    -0.00695,
+    0.00029,
+    0.00176,
+    -0.00443,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00976
+  },
+  "abstain:lightgbm": {
+   "normal": {
+    "n": 448,
+    "events": 280,
+    "win_rate": 0.4263,
+    "mean": 0.00314,
+    "median": -0.01408,
+    "ci95": [
+     -0.00702,
+     0.01373
+    ],
+    "ci_bonferroni": [
+     -0.01376,
+     0.02004
+    ],
+    "profit_factor": 1.092,
+    "max_drawdown_daily_mean_sum": -1.1229,
+    "worst": -0.84419,
+    "p05": -0.12344,
+    "p01": -0.26957,
+    "mean_mae": -0.05991,
+    "mean_hours_held": 24.2,
+    "per_month": 18.7,
+    "ambiguous_share": 0.0089
+   },
+   "adverse": {
+    "n": 437,
+    "events": 276,
+    "win_rate": 0.4165,
+    "mean": 0.00685,
+    "median": -0.01259,
+    "ci95": [
+     -0.00387,
+     0.01881
+    ],
+    "ci_bonferroni": [
+     -0.01132,
+     0.02948
+    ],
+    "profit_factor": 1.194,
+    "max_drawdown_daily_mean_sum": -0.9104,
+    "worst": -0.80626,
+    "p05": -0.13258,
+    "p01": -0.26921,
+    "mean_mae": -0.0627,
+    "mean_hours_held": 25.0,
+    "per_month": 18.2,
+    "ambiguous_share": 0.0229
+   },
+   "fees_doubled": {
+    "n": 448,
+    "events": 280,
+    "win_rate": 0.4263,
+    "mean": 0.00214,
+    "median": -0.01508,
+    "ci95": [
+     -0.00802,
+     0.01273
+    ],
+    "ci_bonferroni": [
+     -0.00802,
+     0.01273
+    ],
+    "profit_factor": 1.061,
+    "max_drawdown_daily_mean_sum": -1.1659,
+    "worst": -0.84519,
+    "p05": -0.12444,
+    "p01": -0.27057,
+    "mean_mae": -0.05991,
+    "mean_hours_held": 24.2,
+    "per_month": 18.7,
+    "ambiguous_share": 0.0089
+   },
+   "gross_mean": 0.00335,
+   "folds_beating_G2": "4 of 6",
+   "fold_means": [
+    0.00406,
+    0.00088,
+    -0.00425,
+    null,
+    0.00828,
+    0.00695,
+    null,
+    -0.00557,
+    null,
+    null
+   ],
+   "success": false,
+   "primary_low_adverse": -0.00387
+  },
+  "abstain:lightgbm_rank": {
+   "normal": {
+    "n": 316,
+    "events": 165,
+    "win_rate": 0.3734,
+    "mean": -0.00223,
+    "median": -0.03131,
+    "ci95": [
+     -0.01022,
+     0.00672
+    ],
+    "ci_bonferroni": [
+     -0.01619,
+     0.01226
+    ],
+    "profit_factor": 0.925,
+    "max_drawdown_daily_mean_sum": -1.229,
+    "worst": -0.27534,
+    "p05": -0.0795,
+    "p01": -0.1239,
+    "mean_mae": -0.04909,
+    "mean_hours_held": 19.3,
+    "per_month": 11.0,
+    "ambiguous_share": 0.0095
+   },
+   "adverse": {
+    "n": 309,
+    "events": 163,
+    "win_rate": 0.3528,
+    "mean": -0.00354,
+    "median": -0.03002,
+    "ci95": [
+     -0.01417,
+     0.00822
+    ],
+    "ci_bonferroni": [
+     -0.02031,
+     0.0208
+    ],
+    "profit_factor": 0.893,
+    "max_drawdown_daily_mean_sum": -1.1676,
+    "worst": -0.39398,
+    "p05": -0.08833,
+    "p01": -0.15474,
+    "mean_mae": -0.05332,
+    "mean_hours_held": 21.5,
+    "per_month": 10.7,
+    "ambiguous_share": 0.0129
+   },
+   "fees_doubled": {
+    "n": 316,
+    "events": 165,
+    "win_rate": 0.3734,
+    "mean": -0.00323,
+    "median": -0.03231,
+    "ci95": [
+     -0.01122,
+     0.00572
+    ],
+    "ci_bonferroni": [
+     -0.01122,
+     0.00572
+    ],
+    "profit_factor": 0.894,
+    "max_drawdown_daily_mean_sum": -1.336,
+    "worst": -0.27634,
+    "p05": -0.0805,
+    "p01": -0.1249,
+    "mean_mae": -0.04909,
+    "mean_hours_held": 19.3,
+    "per_month": 11.0,
+    "ambiguous_share": 0.0095
+   },
+   "gross_mean": -0.00357,
+   "folds_beating_G2": "3 of 4",
+   "fold_means": [
+    0.00749,
+    -0.00873,
+    null,
+    null,
+    -0.0018,
+    null,
+    null,
+    null,
+    null,
+    0.0018
+   ],
+   "success": false,
+   "primary_low_adverse": -0.01417
+  }
+ },
+ "G2_by_regime": {
+  "BEAR_TREND": {
+   "n": 2086.0,
+   "events": 409.0,
+   "mean": -0.00351,
+   "win": 0.33845
+  },
+  "BULL_TREND": {
+   "n": 1883.0,
+   "events": 363.0,
+   "mean": -0.00285,
+   "win": 0.34944
+  },
+  "CRASH": {
+   "n": 209.0,
+   "events": 43.0,
+   "mean": -0.00301,
+   "win": 0.37799
+  },
+  "LIQUIDITY_CONTRACTION": {
+   "n": 272.0,
+   "events": 90.0,
+   "mean": -0.00116,
+   "win": 0.37132
+  },
+  "MOMENTUM_EXPANSION": {
+   "n": 929.0,
+   "events": 177.0,
+   "mean": -0.0029,
+   "win": 0.32723
+  },
+  "RECOVERY": {
+   "n": 908.0,
+   "events": 181.0,
+   "mean": -0.00233,
+   "win": 0.3304
+  },
+  "SIDEWAYS": {
+   "n": 970.0,
+   "events": 284.0,
+   "mean": -0.0028,
+   "win": 0.36082
+  }
+ },
+ "G2_by_family": {
+  "basis_divergence": {
+   "n": 138.0,
+   "events": 121.0,
+   "mean": -0.00297,
+   "win": 0.42754
+  },
+  "breakout_retest": {
+   "n": 208.0,
+   "events": 183.0,
+   "mean": -0.00191,
+   "win": 0.29327
+  },
+  "funding_extreme": {
+   "n": 64.0,
+   "events": 64.0,
+   "mean": 0.01469,
+   "win": 0.4375
+  },
+  "fvg_entry": {
+   "n": 2624.0,
+   "events": 828.0,
+   "mean": -0.00349,
+   "win": 0.30335
+  },
+  "liquidity_sweep_reversal": {
+   "n": 2213.0,
+   "events": 804.0,
+   "mean": -0.00272,
+   "win": 0.34975
+  },
+  "mean_reversion": {
+   "n": 442.0,
+   "events": 309.0,
+   "mean": -0.00656,
+   "win": 0.33937
+  },
+  "momentum": {
+   "n": 432.0,
+   "events": 324.0,
+   "mean": -0.00047,
+   "win": 0.42824
+  },
+  "order_block": {
+   "n": 59.0,
+   "events": 57.0,
+   "mean": -0.00243,
+   "win": 0.42373
+  },
+  "spot_futures_divergence": {
+   "n": 34.0,
+   "events": 33.0,
+   "mean": 0.04135,
+   "win": 0.61765
+  },
+  "structural_reversal": {
+   "n": 451.0,
+   "events": 351.0,
+   "mean": -0.00731,
+   "win": 0.40355
+  },
+  "trend_continuation": {
+   "n": 333.0,
+   "events": 261.0,
+   "mean": 0.00435,
+   "win": 0.43844
+  },
+  "volume_breakout": {
+   "n": 259.0,
+   "events": 218.0,
+   "mean": -0.0094,
+   "win": 0.27413
+  }
+ },
+ "G2_by_year": {
+  "2024": {
+   "n": 1616.0,
+   "events": 184.0,
+   "mean": -0.00279,
+   "win": 0.3323
+  },
+  "2025": {
+   "n": 3655.0,
+   "events": 365.0,
+   "mean": -0.00267,
+   "win": 0.34118
+  },
+  "2026": {
+   "n": 1986.0,
+   "events": 333.0,
+   "mean": -0.00348,
+   "win": 0.35952
+  }
+ },
+ "G2_by_direction": {
+  "long": {
+   "n": 3672.0,
+   "events": 873.0,
+   "mean": -0.00209,
+   "win": 0.3366
+  },
+  "short": {
+   "n": 3585.0,
+   "events": 873.0,
+   "mean": -0.00376,
+   "win": 0.35202
+  }
+ },
+ "best_model_by_mean": "model:ridge",
+ "best_by_regime": {
+  "BEAR_TREND": {
+   "n": 203.0,
+   "events": 147.0,
+   "mean": 0.00038,
+   "win": 0.42365
+  },
+  "BULL_TREND": {
+   "n": 225.0,
+   "events": 147.0,
+   "mean": 0.01067,
+   "win": 0.48
+  },
+  "CRASH": {
+   "n": 48.0,
+   "events": 20.0,
+   "mean": 0.00237,
+   "win": 0.45833
+  },
+  "LIQUIDITY_CONTRACTION": {
+   "n": 21.0,
+   "events": 19.0,
+   "mean": 0.01683,
+   "win": 0.61905
+  },
+  "MOMENTUM_EXPANSION": {
+   "n": 89.0,
+   "events": 57.0,
+   "mean": 0.02194,
+   "win": 0.48315
+  },
+  "RECOVERY": {
+   "n": 129.0,
+   "events": 90.0,
+   "mean": 0.00636,
+   "win": 0.4031
+  },
+  "SIDEWAYS": {
+   "n": 160.0,
+   "events": 113.0,
+   "mean": -0.00268,
+   "win": 0.4125
+  }
+ },
+ "best_by_family": {
+  "basis_divergence": {
+   "n": 76.0,
+   "events": 71.0,
+   "mean": -0.00534,
+   "win": 0.42105
+  },
+  "breakout_retest": {
+   "n": 2.0,
+   "events": 2.0,
+   "mean": 0.11672,
+   "win": 0.5
+  },
+  "funding_extreme": {
+   "n": 12.0,
+   "events": 12.0,
+   "mean": 0.0545,
+   "win": 0.5
+  },
+  "fvg_entry": {
+   "n": 19.0,
+   "events": 16.0,
+   "mean": 0.01647,
+   "win": 0.36842
+  },
+  "liquidity_sweep_reversal": {
+   "n": 168.0,
+   "events": 136.0,
+   "mean": -0.00667,
+   "win": 0.3631
+  },
+  "mean_reversion": {
+   "n": 54.0,
+   "events": 50.0,
+   "mean": 0.02314,
+   "win": 0.51852
+  },
+  "momentum": {
+   "n": 204.0,
+   "events": 179.0,
+   "mean": 0.00313,
+   "win": 0.44608
+  },
+  "order_block": {
+   "n": 11.0,
+   "events": 10.0,
+   "mean": -0.00776,
+   "win": 0.36364
+  },
+  "spot_futures_divergence": {
+   "n": 32.0,
+   "events": 31.0,
+   "mean": 0.03105,
+   "win": 0.625
+  },
+  "structural_reversal": {
+   "n": 149.0,
+   "events": 133.0,
+   "mean": -0.00403,
+   "win": 0.45638
+  },
+  "trend_continuation": {
+   "n": 136.0,
+   "events": 120.0,
+   "mean": 0.02283,
+   "win": 0.49265
+  },
+  "volume_breakout": {
+   "n": 12.0,
+   "events": 11.0,
+   "mean": 0.02625,
+   "win": 0.41667
+  }
+ },
+ "best_by_year": {
+  "2024": {
+   "n": 204.0,
+   "events": 114.0,
+   "mean": 0.00219,
+   "win": 0.45098
+  },
+  "2025": {
+   "n": 509.0,
+   "events": 253.0,
+   "mean": 0.01006,
+   "win": 0.44204
+  },
+  "2026": {
+   "n": 162.0,
+   "events": 127.0,
+   "mean": -0.0017,
+   "win": 0.45062
+  }
+ },
+ "best_by_symbol_top": {
+  "CRVUSDT": {
+   "n": 107.0,
+   "events": 104.0,
+   "mean": -1e-05,
+   "win": 0.46729
+  },
+  "JELLYJELLYUSDT": {
+   "n": 71.0,
+   "events": 59.0,
+   "mean": 0.00874,
+   "win": 0.42254
+  },
+  "MYXUSDT": {
+   "n": 70.0,
+   "events": 58.0,
+   "mean": 0.01135,
+   "win": 0.45714
+  },
+  "CFXUSDT": {
+   "n": 63.0,
+   "events": 61.0,
+   "mean": -0.00357,
+   "win": 0.38095
+  },
+  "MUBARAKUSDT": {
+   "n": 53.0,
+   "events": 48.0,
+   "mean": 0.03419,
+   "win": 0.43396
+  },
+  "TNSRUSDT": {
+   "n": 45.0,
+   "events": 43.0,
+   "mean": 0.04215,
+   "win": 0.6
+  },
+  "SOLUSDT": {
+   "n": 41.0,
+   "events": 39.0,
+   "mean": -0.00436,
+   "win": 0.36585
+  },
+  "BEAMXUSDT": {
+   "n": 36.0,
+   "events": 35.0,
+   "mean": 0.01449,
+   "win": 0.58333
+  },
+  "COWUSDT": {
+   "n": 36.0,
+   "events": 35.0,
+   "mean": 0.01625,
+   "win": 0.52778
+  },
+  "KERNELUSDT": {
+   "n": 36.0,
+   "events": 34.0,
+   "mean": -0.00834,
+   "win": 0.36111
+  }
+ },
+ "crash_rule": {
+  "n": 0
+ },
+ "permutation_control": {
+  "normal": {
+   "n": 680,
+   "events": 421,
+   "win_rate": 0.3044,
+   "mean": -0.00791,
+   "median": -0.0093,
+   "ci95": [
+    -0.01301,
+    -0.00345
+   ],
+   "ci_bonferroni": [
+    -0.01301,
+    -0.00345
+   ],
+   "profit_factor": 0.616,
+   "max_drawdown_daily_mean_sum": -3.013,
+   "worst": -1.0995,
+   "p05": -0.08237,
+   "p01": -0.16118,
+   "mean_mae": -0.03301,
+   "mean_hours_held": 9.3,
+   "per_month": 23.4,
+   "ambiguous_share": 0.0779
+  },
+  "G2": {
+   "n": 7257,
+   "events": 882,
+   "win_rate": 0.3442,
+   "mean": -0.00292,
+   "median": -0.00856,
+   "ci95": [
+    -0.00439,
+    -0.0015
+   ],
+   "ci_bonferroni": [
+    -0.00524,
+    -0.00046
+   ],
+   "profit_factor": 0.86,
+   "max_drawdown_daily_mean_sum": -2.4567,
+   "worst": -1.0995,
+   "p05": -0.08596,
+   "p01": -0.17199,
+   "mean_mae": -0.03587,
+   "mean_hours_held": 11.3,
+   "per_month": 249.9,
+   "ambiguous_share": 0.0659
+  }
+ },
+ "stability_jaccard_top10": {
+  "logreg": [
+   0.611,
+   0.683,
+   0.622,
+   0.785,
+   0.78,
+   0.762,
+   0.644,
+   0.657,
+   0.667
+  ],
+  "lightgbm": [
+   0.336,
+   0.398,
+   0.476,
+   0.507,
+   0.486,
+   0.376,
+   0.468,
+   0.519,
+   0.586
+  ]
+ },
+ "redundancy_last_fold": {
+  "groups": [
+   [
+    "c_IND-002",
+    "c_IND-005"
+   ],
+   [
+    "c_IND-035"
+   ],
+   [
+    "c_SMC-008"
+   ],
+   [
+    "c_SMC-025"
+   ],
+   [
+    "c_SMC-029"
+   ],
+   [
+    "c_IND-007"
+   ]
+  ],
+  "correlated_pairs": {
+   "c_IND-002~c_IND-005": 0.599
+  }
+ },
+ "calibration": {
+  "logreg": {
+   "sigmoid": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22537,
+     "log_loss": 0.64301,
+     "ece": 0.015,
+     "reliability": [
+      [
+       0.1,
+       4,
+       0.1892,
+       0.25
+      ],
+      [
+       0.2,
+       1304,
+       0.2775,
+       0.2929
+      ],
+      [
+       0.3,
+       4725,
+       0.3482,
+       0.3426
+      ],
+      [
+       0.4,
+       1033,
+       0.4331,
+       0.3911
+      ],
+      [
+       0.5,
+       137,
+       0.5353,
+       0.5036
+      ],
+      [
+       0.6,
+       30,
+       0.6475,
+       0.5
+      ],
+      [
+       0.7,
+       16,
+       0.7445,
+       0.125
+      ],
+      [
+       0.8,
+       8,
+       0.8255,
+       0.75
+      ]
+     ]
+    },
+    "verdict": "VERIFIED",
+    "reasons": [],
+    "brier_skill_by_fold": [
+     0.0439,
+     0.0041,
+     -0.0414,
+     0.0087,
+     0.0711,
+     -0.0361,
+     -0.0739,
+     0.0208,
+     0.0381,
+     0.0381
+    ],
+    "ece_by_fold": [
+     0.0283,
+     0.0225,
+     0.0393,
+     0.0381,
+     0.0763,
+     0.0277,
+     0.0482,
+     0.0206,
+     0.043,
+     0.0413
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22286,
+      "log_loss": 0.63761,
+      "ece": 0.0105,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22729,
+      "log_loss": 0.64715,
+      "ece": 0.0265,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.24548,
+      "log_loss": 0.68593,
+      "ece": 0.0882,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22996,
+      "log_loss": 0.65232,
+      "ece": 0.0281,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21731,
+      "log_loss": 0.62618,
+      "ece": 0.0252,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.2213,
+      "log_loss": 0.63453,
+      "ece": 0.0196,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.23291,
+      "log_loss": 0.65879,
+      "ece": 0.03,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25912,
+      "log_loss": 0.71358,
+      "ece": 0.0584,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20769,
+      "log_loss": 0.60544,
+      "ece": 0.0464,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21186,
+      "log_loss": 0.61488,
+      "ece": 0.0251,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22998,
+      "log_loss": 0.65294,
+      "ece": 0.0229,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22173,
+      "log_loss": 0.63498,
+      "ece": 0.0179,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24578,
+      "log_loss": 0.68472,
+      "ece": 0.0454,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24173,
+      "log_loss": 0.67725,
+      "ece": 0.0459,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25443,
+      "log_loss": 0.70369,
+      "ece": 0.0737,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20387,
+      "log_loss": 0.59815,
+      "ece": 0.0782,
+      "reliability": null
+     }
+    }
+   },
+   "isotonic": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22789,
+     "log_loss": 0.69152,
+     "ece": 0.0298,
+     "reliability": [
+      [
+       0.0,
+       60,
+       0.0061,
+       0.3167
+      ],
+      [
+       0.1,
+       113,
+       0.161,
+       0.2389
+      ],
+      [
+       0.2,
+       1764,
+       0.2686,
+       0.2965
+      ],
+      [
+       0.3,
+       3792,
+       0.3531,
+       0.3463
+      ],
+      [
+       0.4,
+       1191,
+       0.4336,
+       0.3938
+      ],
+      [
+       0.5,
+       226,
+       0.5713,
+       0.4204
+      ],
+      [
+       0.6,
+       69,
+       0.6737,
+       0.4638
+      ],
+      [
+       0.7,
+       7,
+       0.7463,
+       0.5714
+      ],
+      [
+       0.8,
+       11,
+       0.8302,
+       0.5455
+      ],
+      [
+       0.9,
+       24,
+       0.9948,
+       0.4167
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 5 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.042,
+     -0.0061,
+     -0.0452,
+     -0.0103,
+     0.052,
+     -0.058,
+     -0.0759,
+     0.0103,
+     0.0391,
+     0.031
+    ],
+    "ece_by_fold": [
+     0.0263,
+     0.0464,
+     0.0482,
+     0.0302,
+     0.0852,
+     0.0412,
+     0.0482,
+     0.0351,
+     0.037,
+     0.0576
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22386,
+      "log_loss": 0.66063,
+      "ece": 0.038,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.23102,
+      "log_loss": 0.7055,
+      "ece": 0.0318,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.25738,
+      "log_loss": 0.928,
+      "ece": 0.1201,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22688,
+      "log_loss": 0.64619,
+      "ece": 0.0231,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21842,
+      "log_loss": 0.70258,
+      "ece": 0.0186,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22444,
+      "log_loss": 0.66881,
+      "ece": 0.0278,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.23673,
+      "log_loss": 0.70324,
+      "ece": 0.0452,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.27254,
+      "log_loss": 0.99295,
+      "ece": 0.0879,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20629,
+      "log_loss": 0.60095,
+      "ece": 0.0568,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21285,
+      "log_loss": 0.66585,
+      "ece": 0.0206,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.2336,
+      "log_loss": 0.66706,
+      "ece": 0.0502,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22487,
+      "log_loss": 0.69263,
+      "ece": 0.0249,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24936,
+      "log_loss": 0.71821,
+      "ece": 0.0827,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24602,
+      "log_loss": 0.78831,
+      "ece": 0.0424,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25996,
+      "log_loss": 0.81782,
+      "ece": 0.0725,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20088,
+      "log_loss": 0.59099,
+      "ece": 0.0774,
+      "reliability": null
+     }
+    }
+   },
+   "raw": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22641,
+     "log_loss": 0.64716,
+     "ece": 0.0281,
+     "reliability": [
+      [
+       0.0,
+       6,
+       0.0499,
+       0.3333
+      ],
+      [
+       0.1,
+       122,
+       0.1751,
+       0.2295
+      ],
+      [
+       0.2,
+       2127,
+       0.2648,
+       0.3047
+      ],
+      [
+       0.3,
+       3502,
+       0.3456,
+       0.3438
+      ],
+      [
+       0.4,
+       1124,
+       0.4376,
+       0.4057
+      ],
+      [
+       0.5,
+       240,
+       0.538,
+       0.4083
+      ],
+      [
+       0.6,
+       71,
+       0.6437,
+       0.3803
+      ],
+      [
+       0.7,
+       35,
+       0.7526,
+       0.5429
+      ],
+      [
+       0.8,
+       16,
+       0.8438,
+       0.5
+      ],
+      [
+       0.9,
+       14,
+       0.9744,
+       0.5714
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0395,
+     -0.0005,
+     -0.0433,
+     0.0088,
+     0.0696,
+     -0.055,
+     -0.0836,
+     0.0114,
+     0.0479,
+     0.0406
+    ],
+    "ece_by_fold": [
+     0.028,
+     0.0354,
+     0.0456,
+     0.0368,
+     0.069,
+     0.0469,
+     0.0558,
+     0.0377,
+     0.0155,
+     0.0619
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22291,
+      "log_loss": 0.6397,
+      "ece": 0.0307,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22886,
+      "log_loss": 0.65239,
+      "ece": 0.0359,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.25063,
+      "log_loss": 0.69949,
+      "ece": 0.1061,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22645,
+      "log_loss": 0.64515,
+      "ece": 0.0354,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21664,
+      "log_loss": 0.6261,
+      "ece": 0.011,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22421,
+      "log_loss": 0.64353,
+      "ece": 0.0344,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.23534,
+      "log_loss": 0.66592,
+      "ece": 0.045,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.2806,
+      "log_loss": 0.76134,
+      "ece": 0.1388,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20665,
+      "log_loss": 0.60218,
+      "ece": 0.0322,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21124,
+      "log_loss": 0.61499,
+      "ece": 0.0169,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23139,
+      "log_loss": 0.65669,
+      "ece": 0.0423,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22265,
+      "log_loss": 0.63868,
+      "ece": 0.027,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.25237,
+      "log_loss": 0.69781,
+      "ece": 0.0741,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.2453,
+      "log_loss": 0.69917,
+      "ece": 0.0552,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25564,
+      "log_loss": 0.71181,
+      "ece": 0.0605,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.19796,
+      "log_loss": 0.58477,
+      "ece": 0.0657,
+      "reliability": null
+     }
+    }
+   }
+  },
+  "tree": {
+   "sigmoid": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22376,
+     "log_loss": 0.63872,
+     "ece": 0.0202,
+     "reliability": [
+      [
+       0.1,
+       258,
+       0.1617,
+       0.1085
+      ],
+      [
+       0.2,
+       1012,
+       0.267,
+       0.2777
+      ],
+      [
+       0.3,
+       4248,
+       0.3539,
+       0.3625
+      ],
+      [
+       0.4,
+       1739,
+       0.4224,
+       0.3732
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0458,
+     -0.002,
+     -0.0471,
+     0.0204,
+     0.085,
+     -0.0323,
+     -0.0584,
+     0.0347,
+     0.0469,
+     0.0675
+    ],
+    "ece_by_fold": [
+     0.0368,
+     0.053,
+     0.0518,
+     0.0125,
+     0.0777,
+     0.0268,
+     0.0461,
+     0.0283,
+     0.0283,
+     0.0375
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22318,
+      "log_loss": 0.63802,
+      "ece": 0.0131,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22444,
+      "log_loss": 0.63962,
+      "ece": 0.0304,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23436,
+      "log_loss": 0.65999,
+      "ece": 0.0805,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23118,
+      "log_loss": 0.65443,
+      "ece": 0.0319,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21942,
+      "log_loss": 0.63022,
+      "ece": 0.0394,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.21823,
+      "log_loss": 0.62673,
+      "ece": 0.02,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22868,
+      "log_loss": 0.64888,
+      "ece": 0.0244,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25515,
+      "log_loss": 0.70627,
+      "ece": 0.0853,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20357,
+      "log_loss": 0.59397,
+      "ece": 0.0844,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20875,
+      "log_loss": 0.60622,
+      "ece": 0.0239,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22823,
+      "log_loss": 0.64921,
+      "ece": 0.0198,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22532,
+      "log_loss": 0.64265,
+      "ece": 0.041,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24662,
+      "log_loss": 0.6865,
+      "ece": 0.0356,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24225,
+      "log_loss": 0.6778,
+      "ece": 0.0163,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25307,
+      "log_loss": 0.70048,
+      "ece": 0.0714,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20573,
+      "log_loss": 0.60145,
+      "ece": 0.0896,
+      "reliability": null
+     }
+    }
+   },
+   "isotonic": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22356,
+     "log_loss": 0.63934,
+     "ece": 0.0184,
+     "reliability": [
+      [
+       0.0,
+       53,
+       0.0195,
+       0.0755
+      ],
+      [
+       0.1,
+       249,
+       0.1278,
+       0.1124
+      ],
+      [
+       0.2,
+       559,
+       0.2591,
+       0.2791
+      ],
+      [
+       0.3,
+       4657,
+       0.3515,
+       0.3567
+      ],
+      [
+       0.4,
+       1739,
+       0.4261,
+       0.3732
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.058,
+     -0.0067,
+     -0.0406,
+     0.0207,
+     0.0819,
+     -0.0305,
+     -0.0663,
+     0.0394,
+     0.0458,
+     0.0783
+    ],
+    "ece_by_fold": [
+     0.0214,
+     0.0676,
+     0.039,
+     0.003,
+     0.0814,
+     0.0216,
+     0.0513,
+     0.0104,
+     0.0315,
+     0.0244
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22297,
+      "log_loss": 0.63747,
+      "ece": 0.0153,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22419,
+      "log_loss": 0.63823,
+      "ece": 0.0293,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23512,
+      "log_loss": 0.66011,
+      "ece": 0.0737,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22941,
+      "log_loss": 0.65098,
+      "ece": 0.0314,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22042,
+      "log_loss": 0.64536,
+      "ece": 0.0487,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.21796,
+      "log_loss": 0.62497,
+      "ece": 0.0234,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22772,
+      "log_loss": 0.64542,
+      "ece": 0.0222,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25421,
+      "log_loss": 0.70361,
+      "ece": 0.0875,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.2014,
+      "log_loss": 0.58578,
+      "ece": 0.0725,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20862,
+      "log_loss": 0.6094,
+      "ece": 0.0247,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22806,
+      "log_loss": 0.6486,
+      "ece": 0.0223,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22665,
+      "log_loss": 0.64549,
+      "ece": 0.0417,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24635,
+      "log_loss": 0.68601,
+      "ece": 0.0368,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24139,
+      "log_loss": 0.676,
+      "ece": 0.0159,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.2524,
+      "log_loss": 0.69889,
+      "ece": 0.0733,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20484,
+      "log_loss": 0.59922,
+      "ece": 0.0922,
+      "reliability": null
+     }
+    }
+   },
+   "raw": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.2226,
+     "log_loss": 0.63569,
+     "ece": 0.0158,
+     "reliability": [
+      [
+       0.0,
+       80,
+       0.0755,
+       0.0875
+      ],
+      [
+       0.1,
+       324,
+       0.1429,
+       0.1759
+      ],
+      [
+       0.2,
+       993,
+       0.2685,
+       0.288
+      ],
+      [
+       0.3,
+       3910,
+       0.3511,
+       0.3565
+      ],
+      [
+       0.4,
+       1950,
+       0.4187,
+       0.3867
+      ]
+     ]
+    },
+    "verdict": "VERIFIED",
+    "reasons": [],
+    "brier_skill_by_fold": [
+     0.0517,
+     0.0083,
+     -0.0436,
+     0.0204,
+     0.0978,
+     -0.0323,
+     -0.0525,
+     0.0367,
+     0.0479,
+     0.0696
+    ],
+    "ece_by_fold": [
+     0.0332,
+     0.0356,
+     0.0374,
+     0.0157,
+     0.0503,
+     0.0198,
+     0.0277,
+     0.0414,
+     0.0162,
+     0.0268
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22235,
+      "log_loss": 0.63609,
+      "ece": 0.0225,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22331,
+      "log_loss": 0.63647,
+      "ece": 0.0293,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23022,
+      "log_loss": 0.64907,
+      "ece": 0.0684,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23157,
+      "log_loss": 0.65623,
+      "ece": 0.0348,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21653,
+      "log_loss": 0.6231,
+      "ece": 0.0282,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.21796,
+      "log_loss": 0.62566,
+      "ece": 0.0319,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22774,
+      "log_loss": 0.64615,
+      "ece": 0.016,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.2586,
+      "log_loss": 0.71377,
+      "ece": 0.1305,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20439,
+      "log_loss": 0.59683,
+      "ece": 0.0549,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.2062,
+      "log_loss": 0.5991,
+      "ece": 0.0173,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22768,
+      "log_loss": 0.64836,
+      "ece": 0.0213,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22354,
+      "log_loss": 0.63892,
+      "ece": 0.0341,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24951,
+      "log_loss": 0.69278,
+      "ece": 0.0571,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24198,
+      "log_loss": 0.67724,
+      "ece": 0.0081,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25247,
+      "log_loss": 0.6994,
+      "ece": 0.0534,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20348,
+      "log_loss": 0.59461,
+      "ece": 0.0828,
+      "reliability": null
+     }
+    }
+   }
+  },
+  "random_forest": {
+   "sigmoid": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22439,
+     "log_loss": 0.64056,
+     "ece": 0.0124,
+     "reliability": [
+      [
+       0.1,
+       77,
+       0.1794,
+       0.2208
+      ],
+      [
+       0.2,
+       1267,
+       0.2668,
+       0.2778
+      ],
+      [
+       0.3,
+       4409,
+       0.3524,
+       0.3509
+      ],
+      [
+       0.4,
+       1469,
+       0.4285,
+       0.3839
+      ],
+      [
+       0.5,
+       35,
+       0.5231,
+       0.5143
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0497,
+     -0.0069,
+     -0.0434,
+     0.0125,
+     0.0839,
+     -0.0338,
+     -0.0639,
+     0.0271,
+     0.0425,
+     0.0634
+    ],
+    "ece_by_fold": [
+     0.0242,
+     0.0488,
+     0.0476,
+     0.0098,
+     0.07,
+     0.0232,
+     0.0489,
+     0.0281,
+     0.026,
+     0.0537
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22335,
+      "log_loss": 0.63848,
+      "ece": 0.0201,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22632,
+      "log_loss": 0.64473,
+      "ece": 0.0191,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23427,
+      "log_loss": 0.66019,
+      "ece": 0.0901,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22919,
+      "log_loss": 0.65041,
+      "ece": 0.0303,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.2193,
+      "log_loss": 0.62999,
+      "ece": 0.04,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22052,
+      "log_loss": 0.63223,
+      "ece": 0.0253,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22792,
+      "log_loss": 0.64784,
+      "ece": 0.0111,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25424,
+      "log_loss": 0.70421,
+      "ece": 0.086,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20678,
+      "log_loss": 0.60324,
+      "ece": 0.0581,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21005,
+      "log_loss": 0.61022,
+      "ece": 0.0174,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22866,
+      "log_loss": 0.65001,
+      "ece": 0.0261,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22226,
+      "log_loss": 0.63598,
+      "ece": 0.0239,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24748,
+      "log_loss": 0.68849,
+      "ece": 0.0257,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.23991,
+      "log_loss": 0.67294,
+      "ece": 0.0588,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25391,
+      "log_loss": 0.70216,
+      "ece": 0.0629,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20944,
+      "log_loss": 0.60982,
+      "ece": 0.1016,
+      "reliability": null
+     }
+    }
+   },
+   "isotonic": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22669,
+     "log_loss": 0.65232,
+     "ece": 0.03,
+     "reliability": [
+      [
+       0.0,
+       129,
+       0.0336,
+       0.1628
+      ],
+      [
+       0.1,
+       137,
+       0.1412,
+       0.2263
+      ],
+      [
+       0.2,
+       1314,
+       0.2633,
+       0.2861
+      ],
+      [
+       0.3,
+       4284,
+       0.3534,
+       0.3583
+      ],
+      [
+       0.4,
+       1082,
+       0.45,
+       0.3808
+      ],
+      [
+       0.5,
+       274,
+       0.5663,
+       0.3796
+      ],
+      [
+       0.6,
+       4,
+       0.641,
+       0.75
+      ],
+      [
+       0.7,
+       9,
+       0.749,
+       0.3333
+      ],
+      [
+       0.8,
+       20,
+       0.8568,
+       0.55
+      ],
+      [
+       0.9,
+       4,
+       0.9826,
+       0.5
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 5 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0382,
+     -0.0408,
+     -0.0477,
+     -0.0028,
+     0.087,
+     -0.0455,
+     -0.0684,
+     0.0208,
+     0.0363,
+     0.0586
+    ],
+    "ece_by_fold": [
+     0.0348,
+     0.0745,
+     0.0569,
+     0.0371,
+     0.0695,
+     0.0217,
+     0.0536,
+     0.0603,
+     0.0335,
+     0.0342
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22551,
+      "log_loss": 0.65962,
+      "ece": 0.0334,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22804,
+      "log_loss": 0.64872,
+      "ece": 0.0402,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.24511,
+      "log_loss": 0.69005,
+      "ece": 0.1272,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23375,
+      "log_loss": 0.66619,
+      "ece": 0.0372,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22099,
+      "log_loss": 0.63409,
+      "ece": 0.0485,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22392,
+      "log_loss": 0.63909,
+      "ece": 0.0325,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22871,
+      "log_loss": 0.66143,
+      "ece": 0.0401,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25904,
+      "log_loss": 0.71446,
+      "ece": 0.1085,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20988,
+      "log_loss": 0.60971,
+      "ece": 0.0633,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21162,
+      "log_loss": 0.63103,
+      "ece": 0.023,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23013,
+      "log_loss": 0.65347,
+      "ece": 0.0358,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.2229,
+      "log_loss": 0.63686,
+      "ece": 0.0236,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.2508,
+      "log_loss": 0.69604,
+      "ece": 0.0556,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24555,
+      "log_loss": 0.69174,
+      "ece": 0.075,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.258,
+      "log_loss": 0.71184,
+      "ece": 0.098,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.21513,
+      "log_loss": 0.62123,
+      "ece": 0.1047,
+      "reliability": null
+     }
+    }
+   },
+   "raw": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22338,
+     "log_loss": 0.63837,
+     "ece": 0.0098,
+     "reliability": [
+      [
+       0.1,
+       1,
+       0.1988,
+       0.0
+      ],
+      [
+       0.2,
+       906,
+       0.2727,
+       0.2406
+      ],
+      [
+       0.3,
+       6064,
+       0.3498,
+       0.3557
+      ],
+      [
+       0.4,
+       286,
+       0.4095,
+       0.4301
+      ]
+     ]
+    },
+    "verdict": "VERIFIED",
+    "reasons": [],
+    "brier_skill_by_fold": [
+     0.0475,
+     0.0076,
+     -0.0416,
+     0.0095,
+     0.0966,
+     -0.0324,
+     -0.0588,
+     0.0252,
+     0.0464,
+     0.0665
+    ],
+    "ece_by_fold": [
+     0.0023,
+     0.0076,
+     0.0394,
+     0.0297,
+     0.0435,
+     0.0097,
+     0.0276,
+     0.0443,
+     0.0178,
+     0.0139
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22194,
+      "log_loss": 0.63541,
+      "ece": 0.0067,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22538,
+      "log_loss": 0.64258,
+      "ece": 0.0081,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23253,
+      "log_loss": 0.65711,
+      "ece": 0.0381,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22977,
+      "log_loss": 0.65151,
+      "ece": 0.0344,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.21762,
+      "log_loss": 0.62636,
+      "ece": 0.0232,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22,
+      "log_loss": 0.63151,
+      "ece": 0.0181,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22754,
+      "log_loss": 0.64679,
+      "ece": 0.0336,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25504,
+      "log_loss": 0.70498,
+      "ece": 0.1168,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20586,
+      "log_loss": 0.60176,
+      "ece": 0.0478,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20879,
+      "log_loss": 0.60749,
+      "ece": 0.0163,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22708,
+      "log_loss": 0.6465,
+      "ece": 0.0047,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22231,
+      "log_loss": 0.63638,
+      "ece": 0.0239,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24953,
+      "log_loss": 0.69288,
+      "ece": 0.0546,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24065,
+      "log_loss": 0.67438,
+      "ece": 0.0297,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25307,
+      "log_loss": 0.70031,
+      "ece": 0.0675,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20504,
+      "log_loss": 0.60078,
+      "ece": 0.0863,
+      "reliability": null
+     }
+    }
+   }
+  },
+  "hist_gb": {
+   "sigmoid": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22467,
+     "log_loss": 0.64088,
+     "ece": 0.0205,
+     "reliability": [
+      [
+       0.0,
+       1,
+       0.096,
+       0.0
+      ],
+      [
+       0.1,
+       165,
+       0.1652,
+       0.1515
+      ],
+      [
+       0.2,
+       1507,
+       0.2668,
+       0.296
+      ],
+      [
+       0.3,
+       4010,
+       0.3512,
+       0.3536
+      ],
+      [
+       0.4,
+       1406,
+       0.4338,
+       0.3841
+      ],
+      [
+       0.5,
+       153,
+       0.5365,
+       0.4248
+      ],
+      [
+       0.6,
+       12,
+       0.6389,
+       0.25
+      ],
+      [
+       0.7,
+       3,
+       0.7321,
+       0.3333
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0413,
+     -0.0028,
+     -0.0453,
+     0.0169,
+     0.0786,
+     -0.0331,
+     -0.0604,
+     0.0238,
+     0.0446,
+     0.0441
+    ],
+    "ece_by_fold": [
+     0.0223,
+     0.0485,
+     0.0459,
+     0.0153,
+     0.0711,
+     0.0336,
+     0.0441,
+     0.0486,
+     0.0415,
+     0.0765
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22381,
+      "log_loss": 0.63941,
+      "ece": 0.0252,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22493,
+      "log_loss": 0.64105,
+      "ece": 0.0234,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.24093,
+      "log_loss": 0.67433,
+      "ece": 0.1013,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23421,
+      "log_loss": 0.66045,
+      "ece": 0.036,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22196,
+      "log_loss": 0.63564,
+      "ece": 0.028,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.21965,
+      "log_loss": 0.63049,
+      "ece": 0.0247,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22709,
+      "log_loss": 0.64579,
+      "ece": 0.0247,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25423,
+      "log_loss": 0.70553,
+      "ece": 0.0896,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20591,
+      "log_loss": 0.6004,
+      "ece": 0.0378,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20917,
+      "log_loss": 0.60735,
+      "ece": 0.0234,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22836,
+      "log_loss": 0.64947,
+      "ece": 0.0245,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22367,
+      "log_loss": 0.63963,
+      "ece": 0.0138,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24994,
+      "log_loss": 0.69389,
+      "ece": 0.0609,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24248,
+      "log_loss": 0.67836,
+      "ece": 0.0175,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.2641,
+      "log_loss": 0.72425,
+      "ece": 0.1141,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20727,
+      "log_loss": 0.60547,
+      "ece": 0.0996,
+      "reliability": null
+     }
+    }
+   },
+   "isotonic": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22633,
+     "log_loss": 0.66225,
+     "ece": 0.0287,
+     "reliability": [
+      [
+       0.0,
+       145,
+       0.0121,
+       0.0759
+      ],
+      [
+       0.1,
+       404,
+       0.1395,
+       0.2574
+      ],
+      [
+       0.2,
+       857,
+       0.2741,
+       0.3057
+      ],
+      [
+       0.3,
+       4342,
+       0.3551,
+       0.3549
+      ],
+      [
+       0.4,
+       1148,
+       0.4342,
+       0.3763
+      ],
+      [
+       0.5,
+       270,
+       0.5368,
+       0.3963
+      ],
+      [
+       0.6,
+       85,
+       0.6331,
+       0.4471
+      ],
+      [
+       0.7,
+       1,
+       0.7003,
+       1.0
+      ],
+      [
+       0.9,
+       5,
+       1.0,
+       0.4
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0344,
+     -0.0231,
+     -0.0452,
+     0.0109,
+     0.0743,
+     -0.0459,
+     -0.0604,
+     0.0161,
+     0.0544,
+     0.0108
+    ],
+    "ece_by_fold": [
+     0.0417,
+     0.0782,
+     0.0575,
+     0.03,
+     0.0723,
+     0.0415,
+     0.0394,
+     0.0625,
+     0.0318,
+     0.0758
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22588,
+      "log_loss": 0.67073,
+      "ece": 0.0351,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22581,
+      "log_loss": 0.64089,
+      "ece": 0.0245,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.2382,
+      "log_loss": 0.66544,
+      "ece": 0.1363,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23685,
+      "log_loss": 0.70719,
+      "ece": 0.0557,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22443,
+      "log_loss": 0.6513,
+      "ece": 0.0407,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22088,
+      "log_loss": 0.65826,
+      "ece": 0.0367,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.2297,
+      "log_loss": 0.68642,
+      "ece": 0.0371,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.26261,
+      "log_loss": 0.80995,
+      "ece": 0.0725,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.2089,
+      "log_loss": 0.70996,
+      "ece": 0.0729,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20997,
+      "log_loss": 0.63144,
+      "ece": 0.0358,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23,
+      "log_loss": 0.65899,
+      "ece": 0.0258,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22646,
+      "log_loss": 0.64732,
+      "ece": 0.0394,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.25022,
+      "log_loss": 0.69653,
+      "ece": 0.0525,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24851,
+      "log_loss": 0.74152,
+      "ece": 0.0653,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.26504,
+      "log_loss": 0.72542,
+      "ece": 0.1113,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.2097,
+      "log_loss": 0.61042,
+      "ece": 0.1023,
+      "reliability": null
+     }
+    }
+   },
+   "raw": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22565,
+     "log_loss": 0.64282,
+     "ece": 0.0464,
+     "reliability": [
+      [
+       0.0,
+       168,
+       0.056,
+       0.0714
+      ],
+      [
+       0.1,
+       383,
+       0.1627,
+       0.2454
+      ],
+      [
+       0.2,
+       1706,
+       0.2603,
+       0.3113
+      ],
+      [
+       0.3,
+       3099,
+       0.3481,
+       0.3662
+      ],
+      [
+       0.4,
+       1483,
+       0.4394,
+       0.3661
+      ],
+      [
+       0.5,
+       340,
+       0.5381,
+       0.4324
+      ],
+      [
+       0.6,
+       67,
+       0.6386,
+       0.4328
+      ],
+      [
+       0.7,
+       10,
+       0.7289,
+       0.7
+      ],
+      [
+       0.8,
+       1,
+       0.842,
+       0.0
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0236,
+     -0.0033,
+     -0.0543,
+     0.0077,
+     0.0774,
+     -0.0425,
+     -0.0628,
+     0.0157,
+     0.0594,
+     0.0575
+    ],
+    "ece_by_fold": [
+     0.0557,
+     0.0634,
+     0.0824,
+     0.0542,
+     0.0646,
+     0.0442,
+     0.0571,
+     0.0546,
+     0.0319,
+     0.0524
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22473,
+      "log_loss": 0.64208,
+      "ece": 0.0437,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22543,
+      "log_loss": 0.64058,
+      "ece": 0.0504,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.2432,
+      "log_loss": 0.67857,
+      "ece": 0.0986,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23453,
+      "log_loss": 0.6612,
+      "ece": 0.06,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22362,
+      "log_loss": 0.63789,
+      "ece": 0.052,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22179,
+      "log_loss": 0.63645,
+      "ece": 0.0412,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22734,
+      "log_loss": 0.64655,
+      "ece": 0.0358,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25714,
+      "log_loss": 0.71193,
+      "ece": 0.1067,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20531,
+      "log_loss": 0.59794,
+      "ece": 0.0329,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20843,
+      "log_loss": 0.60459,
+      "ece": 0.0345,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23039,
+      "log_loss": 0.65424,
+      "ece": 0.0461,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22526,
+      "log_loss": 0.64397,
+      "ece": 0.0292,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.25536,
+      "log_loss": 0.70642,
+      "ece": 0.0876,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24512,
+      "log_loss": 0.68414,
+      "ece": 0.0458,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.26879,
+      "log_loss": 0.73525,
+      "ece": 0.1348,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20596,
+      "log_loss": 0.60152,
+      "ece": 0.0762,
+      "reliability": null
+     }
+    }
+   }
+  },
+  "lightgbm": {
+   "sigmoid": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22441,
+     "log_loss": 0.64069,
+     "ece": 0.0119,
+     "reliability": [
+      [
+       0.1,
+       71,
+       0.1817,
+       0.2254
+      ],
+      [
+       0.2,
+       1425,
+       0.2687,
+       0.2814
+      ],
+      [
+       0.3,
+       4418,
+       0.3521,
+       0.3529
+      ],
+      [
+       0.4,
+       1266,
+       0.4275,
+       0.3855
+      ],
+      [
+       0.5,
+       71,
+       0.5359,
+       0.4366
+      ],
+      [
+       0.6,
+       5,
+       0.6275,
+       0.4
+      ],
+      [
+       0.7,
+       1,
+       0.7009,
+       1.0
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0579,
+     -0.0052,
+     -0.0481,
+     0.0163,
+     0.0838,
+     -0.0346,
+     -0.0652,
+     0.023,
+     0.0452,
+     0.0457
+    ],
+    "ece_by_fold": [
+     0.0237,
+     0.0574,
+     0.0468,
+     0.0109,
+     0.0662,
+     0.0246,
+     0.0427,
+     0.0149,
+     0.0302,
+     0.0668
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22365,
+      "log_loss": 0.63922,
+      "ece": 0.0219,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22572,
+      "log_loss": 0.64334,
+      "ece": 0.0207,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23253,
+      "log_loss": 0.65693,
+      "ece": 0.0479,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.22882,
+      "log_loss": 0.64925,
+      "ece": 0.0273,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22005,
+      "log_loss": 0.6318,
+      "ece": 0.0237,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22136,
+      "log_loss": 0.63443,
+      "ece": 0.0282,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22758,
+      "log_loss": 0.64721,
+      "ece": 0.0169,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.2524,
+      "log_loss": 0.70138,
+      "ece": 0.074,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20857,
+      "log_loss": 0.60786,
+      "ece": 0.0543,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20986,
+      "log_loss": 0.60971,
+      "ece": 0.0252,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.22912,
+      "log_loss": 0.65115,
+      "ece": 0.0258,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22416,
+      "log_loss": 0.64012,
+      "ece": 0.0135,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24876,
+      "log_loss": 0.69157,
+      "ece": 0.0543,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24179,
+      "log_loss": 0.67715,
+      "ece": 0.0232,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25367,
+      "log_loss": 0.70169,
+      "ece": 0.061,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20254,
+      "log_loss": 0.59453,
+      "ece": 0.0718,
+      "reliability": null
+     }
+    }
+   },
+   "isotonic": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.22566,
+     "log_loss": 0.65877,
+     "ece": 0.0328,
+     "reliability": [
+      [
+       0.0,
+       194,
+       0.0516,
+       0.1289
+      ],
+      [
+       0.1,
+       242,
+       0.1387,
+       0.2438
+      ],
+      [
+       0.2,
+       1145,
+       0.2623,
+       0.3127
+      ],
+      [
+       0.3,
+       3648,
+       0.3583,
+       0.3517
+      ],
+      [
+       0.4,
+       1884,
+       0.4245,
+       0.3758
+      ],
+      [
+       0.5,
+       99,
+       0.5314,
+       0.4141
+      ],
+      [
+       0.6,
+       14,
+       0.6425,
+       0.4286
+      ],
+      [
+       0.7,
+       11,
+       0.7478,
+       0.5455
+      ],
+      [
+       0.8,
+       4,
+       0.8348,
+       0.5
+      ],
+      [
+       0.9,
+       16,
+       0.9871,
+       0.625
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 5 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0504,
+     -0.0295,
+     -0.039,
+     -0.0004,
+     0.0815,
+     -0.035,
+     -0.0698,
+     0.0305,
+     0.0446,
+     0.0317
+    ],
+    "ece_by_fold": [
+     0.0214,
+     0.0917,
+     0.0458,
+     0.0233,
+     0.0644,
+     0.0274,
+     0.0502,
+     0.0131,
+     0.0391,
+     0.0794
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22564,
+      "log_loss": 0.67541,
+      "ece": 0.0364,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22648,
+      "log_loss": 0.64484,
+      "ece": 0.0371,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.23169,
+      "log_loss": 0.65315,
+      "ece": 0.0498,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23331,
+      "log_loss": 0.70365,
+      "ece": 0.0368,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22125,
+      "log_loss": 0.64655,
+      "ece": 0.0542,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22146,
+      "log_loss": 0.6464,
+      "ece": 0.0409,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.2288,
+      "log_loss": 0.66193,
+      "ece": 0.0279,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.25489,
+      "log_loss": 0.71474,
+      "ece": 0.0578,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.21709,
+      "log_loss": 0.73784,
+      "ece": 0.0724,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.21071,
+      "log_loss": 0.63106,
+      "ece": 0.046,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23086,
+      "log_loss": 0.65653,
+      "ece": 0.0413,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22496,
+      "log_loss": 0.64175,
+      "ece": 0.0269,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.24994,
+      "log_loss": 0.71918,
+      "ece": 0.0652,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24048,
+      "log_loss": 0.69911,
+      "ece": 0.0401,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25609,
+      "log_loss": 0.74064,
+      "ece": 0.0672,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.20362,
+      "log_loss": 0.59521,
+      "ece": 0.0839,
+      "reliability": null
+     }
+    }
+   },
+   "raw": {
+    "pooled": {
+     "n": 7257,
+     "base_rate": 0.3442,
+     "brier": 0.2257,
+     "log_loss": 0.64335,
+     "ece": 0.0485,
+     "reliability": [
+      [
+       0.0,
+       58,
+       0.0872,
+       0.0862
+      ],
+      [
+       0.1,
+       590,
+       0.1591,
+       0.2237
+      ],
+      [
+       0.2,
+       1872,
+       0.2584,
+       0.321
+      ],
+      [
+       0.3,
+       2833,
+       0.349,
+       0.3646
+      ],
+      [
+       0.4,
+       1531,
+       0.4415,
+       0.3625
+      ],
+      [
+       0.5,
+       336,
+       0.5354,
+       0.4464
+      ],
+      [
+       0.6,
+       35,
+       0.6208,
+       0.6
+      ],
+      [
+       0.7,
+       2,
+       0.7173,
+       0.5
+      ]
+     ]
+    },
+    "verdict": "PROBABILITY_NOT_VERIFIED",
+    "reasons": [
+     "Brier skill positive in 6 of 10 folds"
+    ],
+    "brier_skill_by_fold": [
+     0.0583,
+     -0.0058,
+     -0.0592,
+     0.0078,
+     0.081,
+     -0.047,
+     -0.0716,
+     0.0123,
+     0.0463,
+     0.0403
+    ],
+    "ece_by_fold": [
+     0.0145,
+     0.0564,
+     0.0688,
+     0.0527,
+     0.0642,
+     0.0528,
+     0.0648,
+     0.0896,
+     0.0459,
+     0.0642
+    ],
+    "by_regime": {
+     "BEAR_TREND": {
+      "n": 2086,
+      "base_rate": 0.3384,
+      "brier": 0.22539,
+      "log_loss": 0.64326,
+      "ece": 0.0548,
+      "reliability": null
+     },
+     "BULL_TREND": {
+      "n": 1883,
+      "base_rate": 0.3494,
+      "brier": 0.22673,
+      "log_loss": 0.64496,
+      "ece": 0.0556,
+      "reliability": null
+     },
+     "CRASH": {
+      "n": 209,
+      "base_rate": 0.378,
+      "brier": 0.2308,
+      "log_loss": 0.65242,
+      "ece": 0.0429,
+      "reliability": null
+     },
+     "LIQUIDITY_CONTRACTION": {
+      "n": 272,
+      "base_rate": 0.3713,
+      "brier": 0.23071,
+      "log_loss": 0.65549,
+      "ece": 0.0449,
+      "reliability": null
+     },
+     "MOMENTUM_EXPANSION": {
+      "n": 929,
+      "base_rate": 0.3272,
+      "brier": 0.22012,
+      "log_loss": 0.63153,
+      "ece": 0.0395,
+      "reliability": null
+     },
+     "RECOVERY": {
+      "n": 908,
+      "base_rate": 0.3304,
+      "brier": 0.22522,
+      "log_loss": 0.64309,
+      "ece": 0.0605,
+      "reliability": null
+     },
+     "SIDEWAYS": {
+      "n": 970,
+      "base_rate": 0.3608,
+      "brier": 0.22766,
+      "log_loss": 0.64666,
+      "ece": 0.0472,
+      "reliability": null
+     }
+    },
+    "by_family": {
+     "basis_divergence": {
+      "n": 138,
+      "base_rate": 0.4275,
+      "brier": 0.26299,
+      "log_loss": 0.72535,
+      "ece": 0.0923,
+      "reliability": null
+     },
+     "breakout_retest": {
+      "n": 208,
+      "base_rate": 0.2933,
+      "brier": 0.20555,
+      "log_loss": 0.60177,
+      "ece": 0.0545,
+      "reliability": null
+     },
+     "fvg_entry": {
+      "n": 2624,
+      "base_rate": 0.3034,
+      "brier": 0.20923,
+      "log_loss": 0.60742,
+      "ece": 0.036,
+      "reliability": null
+     },
+     "liquidity_sweep_reversal": {
+      "n": 2213,
+      "base_rate": 0.3498,
+      "brier": 0.23261,
+      "log_loss": 0.65959,
+      "ece": 0.0644,
+      "reliability": null
+     },
+     "mean_reversion": {
+      "n": 442,
+      "base_rate": 0.3394,
+      "brier": 0.22651,
+      "log_loss": 0.64541,
+      "ece": 0.036,
+      "reliability": null
+     },
+     "momentum": {
+      "n": 432,
+      "base_rate": 0.4282,
+      "brier": 0.25398,
+      "log_loss": 0.70329,
+      "ece": 0.0879,
+      "reliability": null
+     },
+     "structural_reversal": {
+      "n": 451,
+      "base_rate": 0.4035,
+      "brier": 0.24367,
+      "log_loss": 0.68104,
+      "ece": 0.0659,
+      "reliability": null
+     },
+     "trend_continuation": {
+      "n": 333,
+      "base_rate": 0.4384,
+      "brier": 0.25485,
+      "log_loss": 0.70432,
+      "ece": 0.0952,
+      "reliability": null
+     },
+     "volume_breakout": {
+      "n": 259,
+      "base_rate": 0.2741,
+      "brier": 0.19988,
+      "log_loss": 0.58555,
+      "ece": 0.0812,
+      "reliability": null
+     }
+    }
+   }
+  }
+ },
+ "conflicts": {
+  "total": 1987,
+  "outcomes": {
+   "NO_TRADE": 1972,
+   "INSUFFICIENT_EVIDENCE": 15
+  },
+  "chosen": {
+   "n": 0
+  },
+  "naive": {
+   "n": 1987,
+   "clusters": 726,
+   "mean": -0.001133171324641986,
+   "low": -0.005710135223826165,
+   "high": 0.003760578297034857
+  },
+  "always_long": {
+   "n": 1987,
+   "clusters": 726,
+   "mean": 0.0014376498590618764,
+   "low": -0.0031828177835631077,
+   "high": 0.0064478817435957535
+  },
+  "always_short": {
+   "n": 1987,
+   "clusters": 726,
+   "mean": -0.004823370681267989,
+   "low": -0.008425709402611168,
+   "high": -0.0013464386928331178
+  },
+  "abstained": 1987,
+  "examples": [
+   {
+    "fold": "2024-07-01",
+    "symbol": "ARPAUSDT",
+    "timestamp": 1722405600000,
+    "outcome": "NO_TRADE",
+    "chosen_return": null,
+    "naive_side": "short",
+    "naive_return": -0.0031976032170984983,
+    "long_return": 0.02495450417950572,
+    "short_return": -0.0031976032170984983,
+    "event_day": "Futures:19935",
+    "reasons": [
+     "long: liquidity_sweep_reversal.long: train low -0.47R, score 0.366, risk ok",
+     "short: fvg_entry.short: train low -0.71R, score 0.201, risk ok"
+    ]
+   },
+   {
+    "fold": "2024-07-01",
+    "symbol": "ARPAUSDT",
+    "timestamp": 1724493600000,
+    "outcome": "NO_TRADE",
+    "chosen_return": null,
+    "naive_side": "long",
+    "naive_return": -0.04422527399415341,
+    "long_return": -0.04422527399415341,
+    "short_return": -0.028804528478682968,
+    "event_day": "Futures:19959",
+    "reasons": [
+     "long: trend_continuation.long: train low -0.31R, score 0.328, risk ok; volume_breakout.long: train low -0.96R, score 0.281, risk ok",
+     "short: mean_reversion.short: train low -0.37R, score 0.273, risk ok"
+    ]
+   },
+   {
+    "fold": "2024-07-01",
+    "symbol": "ARPAUSDT",
+    "timestamp": 1724536800000,
+    "outcome": "NO_TRADE",
+    "chosen_return": null,
+    "naive_side": "long",
+    "naive_return": 0.016397222769339737,
+    "long_return": 0.016397222769339737,
+    "short_return": 0.03850911924752678,
+    "event_day": "Futures:19959",
+    "reasons": [
+     "long: order_block.long: too little training evidence",
+     "short: liquidity_sweep_reversal.short: train low -0.41R, score 0.339, risk ok"
+    ]
+   },
+   {
+    "fold": "2024-07-01",
+    "symbol": "ARPAUSDT",
+    "timestamp": 1724551200000,
+    "outcome": "NO_TRADE",
+    "chosen_return": null,
+    "naive_side": "long",
+    "naive_return": 0.015320860514115742,
+    "long_return": 0.015320860514115742,
+    "short_return": 0.08835379761451954,
+    "event_day": "Futures:19960",
+    "reasons": [
+     "long: breakout_retest.long: too little training evidence; fvg_entry.long: train low -0.64R, score 0.358, risk ok",
+     "short: structural_reversal.short: train low -0.54R, score 0.437, risk ok"
+    ]
+   },
+   {
+    "fold": "2024-07-01",
+    "symbol": "ARPAUSDT",
+    "timestamp": 1727247600000,
+    "outcome": "NO_TRADE",
+    "chosen_return": null,
+    "naive_side": "long",
+    "naive_return": -0.005036638203839704,
+    "long_return": -0.005036638203839704,
+    "short_return": -0.030711034494411794,
+    "event_day": "Futures:19991",
+    "reasons": [
+     "long: fvg_entry.long: train low -0.64R, score 0.129, risk ok",
+     "short: structural_reversal.short: train low -0.54R, score 0.259, risk ok"
+    ]
+   }
+  ]
+ },
+ "seconds": 91.3
+}

@@ -1,0 +1,324 @@
+{
+ "collector_version": "FC1",
+ "comparison": {
+  "baseline": "the model must also beat the mean of all G2 candidates of the same hours",
+  "models": "each model judged on its own against the bar; paired difference on shared candidates reported, not used for the verdict"
+ },
+ "costs": {
+  "adverse_slippage_multiplier": 3,
+  "fee_per_side": 0.0005,
+  "funding": "settled rates while open",
+  "slippage": 0.0005,
+  "slippage_thin": 0.0015,
+  "thin_volume": 10000000.0
+ },
+ "duration": {
+  "maximum_days": 180,
+  "minimum_days": 90,
+  "rule": "evaluate once, at the first daily check on or after day 90 when the minimum sample is met; otherwise continue to day 180; at day 180 an unmet minimum sample means INCONCLUSIVE"
+ },
+ "features": {
+  "brain": "brains.futures.FuturesBrain defaults (Phase 4 v4.0.0)",
+  "builder": "ml.dataset.features + same-hour counts (forward.collector.rows_for)",
+  "version": "F1"
+ },
+ "frozen_files": {
+  "brains/__init__.py": "549deff64acec0edde5f6c9a52fdacf75d6f5ac315012f24650c2671b1cd7d91",
+  "brains/adapters.py": "7db4e0a6f1092cbe6b0c17594255f6f7af035b2430307cc08309dfca6a773884",
+  "brains/base.py": "ce19a6a57727b2547e39bde2185f3ccfeb02371de295601f90aefb1e8e3e7d3c",
+  "brains/common.py": "748fe279aa1e636e0b85bcba44d497bf0c18ce63ca68e500f0f94dabf58c7665",
+  "brains/futures.py": "72595e967335f39f0d3256c1a53d8feac725de62ae47364b651052b3075617d6",
+  "brains/regime.py": "cea62067affa68339bd9068b74587b59b015b8a82bf6ba929d6a54b85588405b",
+  "decision/confirm.py": "7263308afc604c665d330e177e7ca321507591964c01d4789ed1cb6878f4ca44",
+  "decision/engine.py": "ca9d687aed6d573479ac4a268a9af98e54d6b56cb1a07fe00e0b6682b04153cc",
+  "forward/binance.py": "d8fa62d2dfa94f69b060666b8242e8fc51c85b5c3ea9ae0ad66edb8fe4be167d",
+  "forward/collector.py": "0d7c0439fb11223849adf3cde836f8b2fd879dc837957328b65da78f8e846159",
+  "forward/frozen/logreg.json": "4c141e48fc48604e86726c0114cceeb4cd963eebdc8808a2c8a7fd4c8bd03138",
+  "forward/frozen/models.json": "216a27a27dc67313aff369e3fae46a47c24b17d29104266c28f16188c8611e44",
+  "forward/frozen/ridge.json": "d7304fb0447a0dc26ac4d796d585f1bbd38ea0076cb5d67b27bbb6981ba2646f",
+  "forward/live.py": "64f758802ae6743fb17e444272a80d3e7bb785ff0ade1a2c7b238b4f5da7f104",
+  "forward/models.py": "e979ffa6ba8521a70a4516c7c4eff5ec9bd8cc7b927ecbc311734dad21304a6e",
+  "forward/monitor.py": "77a934758bfdd28a63e16fb453c3578256e6123902bd51807e6625ca82cef413",
+  "forward/outcomes.py": "f972b0d52b411dea563bc2d0e7f4af304a506926961f273e78888dd5deecc75a",
+  "forward/report.py": "d1ac795ecf0441ad2d374320d0815c65f5513dd21125abd515c579c67711e232",
+  "forward/store.py": "5077f5035c77abc1519a4806f0403aa6c8d856e771cf5cde27d55db95c1d1b86",
+  "knowledge/__init__.py": "97f49fd3e79455a8a3c82611990bbde8ab4886c0acf245244a7b8f322976f39a",
+  "knowledge/build.py": "0c1773a8c4097e0141094890636ce052c6069bf471486f3414ca9b3c7705eb11",
+  "knowledge/catalog.py": "cb7a36f995f53cb96814bfb5ccc9719a879a8af6b0578042ef0b0e7bed4f073a",
+  "knowledge/detectors.py": "81c677917671f4be4a6f3ab0c582e1fb912a29ed51cbaef77cad575c8907f019",
+  "knowledge/features.py": "402d3163d58c320678e6ccd71684938a315b834783549181cb774ff3a7a27aa7",
+  "knowledge/registry.py": "48e78545e12850f45408fcfbc80ca14d3384024a1c5a41358c92c4c72343b321",
+  "knowledge/relations.json": "54b30f6d85bee5074f14268e45c6f773e242f9317d6308939480d74da30a7b7d",
+  "knowledge/relations.py": "f5fe434ccae0e15a423890f7159af3fec1395b87a11dba022d57603b129c2cc4",
+  "knowledge/techniques.json": "9fb95e39f0efaa8a9e907fdce2e0f7b4255ec18d5d3b0adab0318662c270b520",
+  "ml/dataset.py": "535e593ad37cbf4649fbd4f751c83d98f7decc90b3549520b142da1cd96dd9b2",
+  "ml/groups.py": "7f026e06f5002d7dd8da4d4570244b47f67fda4ce093f84add7c5db9791264dc",
+  "ml/labels.py": "8186b58e2d00ca53b60d4d8abddc74d974bf6e28697ca9c78c17a5c499602dd6",
+  "ml/results/phase5_futures.json": "5edf2cf4a9c576506dd2582fecf0b60fd48bed9d37446596c0e54bfdb88bb6b9"
+ },
+ "labels": {
+  "primary": "adverse execution: entry at the open of the first full hour after the prediction (bar i+2), slippage x3, fees 0.05% per side, settled funding, stop first when stop and target fall in one bar, target must trade through by 0.1%, 72 h horizon",
+  "secondary": "same entry with normal slippage (0.05% per side, 0.15% under 10 M USD 24 h volume)",
+  "version": "L1"
+ },
+ "market": "Binance USD-M perpetual futures (public market data only)",
+ "metrics": {
+  "independent_events": "UTC calendar day (all selections of one day form one cluster)",
+  "primary": "mean primary net return per selected, resolved candidate; day-clustered bootstrap (4000 resamples, seed 3) 97.5% interval (Bonferroni for 2 models)",
+  "secondary": [
+   "median",
+   "win rate",
+   "profit factor",
+   "worst",
+   "5% tail",
+   "max drawdown of the daily mean sum",
+   "mean MAE",
+   "holding hours",
+   "secondary (normal slippage) mean",
+   "fees doubled mean",
+   "by regime",
+   "by direction",
+   "ambiguous share",
+   "unresolved share",
+   "logistic score calibration (ECE, Brier) - stays PROBABILITY_NOT_VERIFIED unless the Phase 5 calibration rule passes on >= 1000 forward labels",
+   "NO_TRADE engine population (secondary) vs primary",
+   "all G2 candidates of the same hours (baseline)"
+  ]
+ },
+ "minimum_sample": {
+  "expected": "Phase 5 selected about 0.9 candidates per day on this universe: about 80 in 90 days, so about 110-120 days are expected",
+  "independent_days": 30,
+  "per_model": true,
+  "selected_resolved": 100
+ },
+ "missing_data": {
+  "policy": "missing hours, symbols and outcomes are counted and reported; never filled; UNRESOLVED and NO_STOP outcomes are excluded from the mean and reported; if more than 25% of the hours are MISSED the result is INCONCLUSIVE whatever the returns"
+ },
+ "models": {
+  "logreg": {
+   "cut_rule": "90th percentile of calibration-period scores (Phase 5 spec5.json selection rule)",
+   "json": "forward/frozen/logreg.json",
+   "json_sha256": "4c141e48fc48604e86726c0114cceeb4cd963eebdc8808a2c8a7fd4c8bd03138",
+   "model_id": "P5-Futures-logreg-2026-10-01-685058da",
+   "selection_cut": 0.42442823882632674,
+   "source_artifact_sha256": "4019c30252397e1417cc1503a90974d43cd11821dc2e5d639da91f0deba588ec",
+   "training_label_end_ms": 1785254400000
+  },
+  "ridge": {
+   "cut_rule": "90th percentile of calibration-period scores (Phase 5 spec5.json selection rule)",
+   "json": "forward/frozen/ridge.json",
+   "json_sha256": "d7304fb0447a0dc26ac4d796d585f1bbd38ea0076cb5d67b27bbb6981ba2646f",
+   "model_id": "P5-Futures-ridge-2026-10-01-685058da",
+   "selection_cut": -0.009359516927389344,
+   "source_artifact_sha256": "b961a6c57b6623c5b2010942f134bb7c5f1c2e0d8a534ea946ed8274d7a21983",
+   "training_label_end_ms": 1785254400000
+  }
+ },
+ "monitoring": "forward.monitor: MISSED, FAILED, DELAYED (> 20 min), DUPLICATE; ALERT turns the job red",
+ "name": "AXION Phase 6 forward shadow evaluation of the Phase 5 Futures logistic and ridge models",
+ "previous_spec_sha256": [
+  "0bf2f025e4aabe021be7a1c108d52d38338800494c3b3555890c22e953eac96d",
+  "e54ccf5e904f7493874e8de8dc39b54b4abf2a7a8b9522ec258e0581634f4f12"
+ ],
+ "promotion": {
+  "rule": "PASSED only makes a model eligible for a separately approved production proposal (Phase 7+); nothing is activated automatically; probabilities stay unverified unless verified by the rule above"
+ },
+ "runs_from": "the sanitized standalone Futures collector bundle (forward.deploy.make_bundle); frozen_files hold the hashes of the published content",
+ "safety": {
+  "emergency_stop": "read each run; on or unreadable -> decisions BLOCKED",
+  "model_activation": false,
+  "orders": false,
+  "paper_only": true,
+  "phone_messages": false
+ },
+ "sampling": {
+  "freshness_min": 50,
+  "history_hours": 1000,
+  "max_clock_skew_ms": 5000,
+  "missed_policy": "an hour without a run, or a run more than 50 min after the close, is recorded MISSED and never reconstructed",
+  "schedule": "every closed UTC hour"
+ },
+ "selection": {
+  "cooldown_hours": 24,
+  "primary_population": "model selections by the Phase 5 rule, whatever the NO_TRADE engine decides",
+  "rule": "G2 (first family per symbol-bar-direction, 24 h cooldown per symbol and direction) and model score >= frozen cut",
+  "secondary_population": "selections the NO_TRADE engine turned into RESEARCH_LONG or RESEARCH_SHORT"
+ },
+ "start": {
+  "exact_start_ms": null,
+  "note": "no forward observation exists before activation; rehearsal and backfill records never count",
+  "rule": "the first full UTC hour after the owner's ACTIVATION record in the LIVE store; that record holds the exact start_ms and this spec's sha256"
+ },
+ "status_rule": "frozen before any forward observation; changes after LIVE activation are not allowed",
+ "stopping": {
+  "rule": "no early stop for good or bad results; interim views are operational only (collector health, data quality); a collector or data failure longer than 7 days pauses the clock and is reported"
+ },
+ "success": {
+  "FAILED": "minimum sample met and the bar not passed",
+  "INCONCLUSIVE": "minimum sample not met by day 180, or missed hours > 25%",
+  "PASSED": "per model: lower bound of the 97.5% day-clustered interval of the primary mean > 0, primary mean above the G2 baseline mean, minimum sample met, missed hours <= 25%"
+ },
+ "universe": [
+  {
+   "not_a_coin": false,
+   "symbol": "TNSRUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "FIGHTUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "DENTUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "TACUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "TWTUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "UNITREEUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "COPPERUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "FTTUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "MDBUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "ROSEUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "JELLYJELLYUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "MUBARAKUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "ARPAUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "CRVUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "SOLUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "HOMEUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "HYPERUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "MYXUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "BEAMXUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "IRENUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "ABBVUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "REDUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "HOODUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "OLUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "BUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "MORPHOUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "NBISUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "CUDISUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "BLZUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "COINUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "KERNELUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "FUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "AKAMUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "GIGADEVUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "DEGOUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "HK0992USDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "CFXUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "UBUSDT"
+  },
+  {
+   "not_a_coin": true,
+   "symbol": "CLUSDT"
+  },
+  {
+   "not_a_coin": false,
+   "symbol": "COWUSDT"
+  }
+ ],
+ "version": "FS1"
+}
