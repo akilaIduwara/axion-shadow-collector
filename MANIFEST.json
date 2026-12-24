@@ -1,7 +1,7 @@
 {
  "files": {
-  ".github/workflows/collect.yml": "a60d69b91059f0f19519fe180f7f8b5efa4ec5b3d7e77c4da1454431cee5ce68",
-  ".github/workflows/watchdog.yml": "2f0f94309ff91ec602d26c9e7c205188bfb50b4eb7e655aa4db1cc92cc2eb451",
+  ".github/workflows/collect.yml": "47a0e429cab3907c4cb86a535da4e2b9483b1b543e1fe59c8f231edf4c02b4d2",
+  ".github/workflows/watchdog.yml": "4e7f9085e6f8ae9bae775b3b580f3f2110ca5597152cfe780d868761e80de1d1",
   ".gitignore": "ce46471ec27a7f3d509e63c215574daf7468c41b5dc9dba07926022f32743c59",
   "README.md": "a8050e8080b2d58590a24b4dd90858aca86382d47abd3717894663b86d396ba2",
   "brains/__init__.py": "549deff64acec0edde5f6c9a52fdacf75d6f5ac315012f24650c2671b1cd7d91",
@@ -46,7 +46,7 @@
   "ml/wf.py": "1acf641e94c070f97ca859445d69fe84092c208054c9d703090056ebd2a76f85",
   "requirements-collector.txt": "561a1007cf91c40236791a8701054e9217c2be4b187312a002b530348682f527"
  },
- "source_commit": "dbe1600c1d364e89470889787475ef382005b2ec",
+ "source_commit": "c748f27d0c2a1dbe107a2767669d10b57e96842d",
  "source_repository": "private development repository, branch dev/evidence-platform",
  "spec_sha256": "319f3f0ec3ebd62c4cd3e4697252c418a0e6233d8e01ae7dc5ec3530dad09912"
 }

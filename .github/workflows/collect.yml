@@ -17,14 +17,24 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-        with: { persist-credentials: false }
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
-        with: { ref: evidence, path: evidence, fetch-depth: 1 }
+        with:
+          ref: evidence
+          path: evidence
+          fetch-depth: 1
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip, cache-dependency-path: requirements-collector.txt }
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-collector.txt
       - run: pip install -r requirements-collector.txt
       - uses: actions/cache/restore@v4
-        with: { path: market-cache, key: market-${{ github.run_id }}, restore-keys: market- }
+        with:
+          path: market-cache
+          key: market-${{ github.run_id }}
+          restore-keys: market-
       - name: Collect the last closed hour, then reconcile finished outcomes
         env:
           AXION_SWITCH_URL: ${{ vars.AXION_SWITCH_URL }}     # optional read-only emergency-stop endpoint; empty -> fail closed (decisions BLOCKED)
@@ -50,7 +60,11 @@ jobs:
           exit 1
       - uses: actions/cache/save@v4
         if: always()
-        with: { path: market-cache, key: market-${{ github.run_id }} }
+        with:
+          path: market-cache
+          key: market-${{ github.run_id }}
       - name: Report a monitoring ALERT
         if: steps.monitor.outcome == 'failure'
-        run: { echo "monitoring ALERT: see evidence/monitor.json on the evidence branch"; exit 1; }
+        run: |
+          echo "monitoring ALERT: see monitor.json on the evidence branch"
+          exit 1
