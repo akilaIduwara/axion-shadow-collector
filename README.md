@@ -13,7 +13,10 @@ Evidence: branch `evidence`, append-only and hash-chained (`evidence.jsonl`), pl
 `monitor.json` (MISSED, FAILED, DELAYED, DUPLICATE). Source: see `MANIFEST.json`.
 
 ## State
-The schedules in `.github/workflows/collect.yml` and `watchdog.yml` are **commented out**: nothing runs until the owner activates the study.
+**Study ACTIVE since 2026-12-25 06:00 UTC** (ACTIVATION record on the `evidence` branch; minimum end 2027-03-25, maximum end 2027-06-23).
+The collector runs hourly on a dedicated VM in a non-restricted region (GitHub-hosted runners get HTTP 451 from Binance), from this commit's
+code, and appends to the `evidence` branch with a deploy key limited to this repository. `.github/workflows/collect.yml` stays disabled.
+`watchdog.yml` runs every 6 hours (read-only) and fails, which emails the owner, when no OK run happened for more than 3 hours.
 
 ## Activation (owner only, once)
 1. `python -m forward.live --store evidence/evidence.jsonl --activate --approved-by <owner>` in a checkout of the `evidence` branch, commit, push.

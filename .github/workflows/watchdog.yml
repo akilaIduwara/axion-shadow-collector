@@ -1,9 +1,9 @@
 # Watchdog of the public shadow-collector repository: notices a collector that stopped running at all (the hourly job cannot report its own
-# absence). Read-only. SCHEDULE DISABLED until the owner's final approval (see README.md, "Activation").
+# absence). Read-only. Schedule active since the study activation (25 Dec 2026).
 name: Forward shadow watchdog (read-only)
 on:
-  # schedule:
-  #   - cron: "37 */6 * * *"       # every 6 hours
+  schedule:
+    - cron: "37 */6 * * *"         # every 6 hours (activated 25 Dec 2026 with the owner's approval)
   workflow_dispatch: {}
 permissions:
   contents: read
