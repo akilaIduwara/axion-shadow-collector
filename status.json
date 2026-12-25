@@ -1,35 +1,35 @@
 {
  "mode": "LIVE",
- "now_ms": 1798229062837,
+ "now_ms": 1798232662419,
  "store_ok": true,
  "store_problems": [],
- "records": 58,
+ "records": 61,
  "collector": {
-  "runs": 15,
-  "ok": 15,
+  "runs": 16,
+  "ok": 16,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 15,
+  "expected_hours": 16,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798229043481,
+  "last_successful_run_ms": 1798232643534,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 42,
-  "pending_outcomes": 42,
+  "predictions": 44,
+  "pending_outcomes": 44,
   "completed_outcomes": 0,
-  "candidates": 21
+  "candidates": 22
  },
  "outcome_status": {},
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 21,
+   "predictions": 22,
    "selected": 0,
    "decisions": {
-    "BLOCKED": 21
+    "BLOCKED": 22
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -70,10 +70,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 21,
+   "predictions": 22,
    "selected": 1,
    "decisions": {
-    "BLOCKED": 21
+    "BLOCKED": 22
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -119,7 +119,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 0.59,
+  "days": 0.63,
   "minimum_days": 90,
   "maximum_days": 180
  }
