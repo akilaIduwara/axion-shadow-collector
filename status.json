@@ -1,35 +1,35 @@
 {
  "mode": "LIVE",
- "now_ms": 1798185867698,
+ "now_ms": 1798189462249,
  "store_ok": true,
  "store_problems": [],
- "records": 14,
+ "records": 23,
  "collector": {
-  "runs": 3,
-  "ok": 3,
+  "runs": 4,
+  "ok": 4,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 3,
+  "expected_hours": 4,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798185843574,
+  "last_successful_run_ms": 1798189443498,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 10,
-  "pending_outcomes": 10,
+  "predictions": 18,
+  "pending_outcomes": 18,
   "completed_outcomes": 0,
-  "candidates": 5
+  "candidates": 9
  },
  "outcome_status": {},
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 5,
+   "predictions": 9,
    "selected": 0,
    "decisions": {
-    "BLOCKED": 5
+    "BLOCKED": 9
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -70,10 +70,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 5,
-   "selected": 0,
+   "predictions": 9,
+   "selected": 1,
    "decisions": {
-    "BLOCKED": 5
+    "BLOCKED": 9
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -89,7 +89,7 @@
    "g2_baseline": {
     "n": 0
    },
-   "selected_blocked": 0,
+   "selected_blocked": 1,
    "populations": {
     "model_selection": "primary: every selected prediction whatever the engine decided (BLOCKED included); judges the MODEL only",
     "confirmation_engine": "engine_population: decision RESEARCH_LONG or RESEARCH_SHORT only, descriptive, no verdict; BLOCKED, NO_TRADE, CONFLICTED, RESEARCH_WATCH, INSUFFICIENT_DATA and INVALID_DATA never count as confirmations"
@@ -119,7 +119,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 0.09,
+  "days": 0.13,
   "minimum_days": 90,
   "maximum_days": 180
  }
