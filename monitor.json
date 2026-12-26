@@ -1,19 +1,19 @@
 {
  "level": "OK",
- "now_ms": 1798254262458,
+ "now_ms": 1798257861586,
  "window_start_ms": 1798178400000,
  "alerts": [],
  "counts": {
-  "due_hours": 21,
-  "ok_hours": 21,
+  "due_hours": 22,
+  "ok_hours": 22,
   "missed": 0,
   "missed_records": 0,
   "failed": 0,
   "delayed": 0,
   "duplicate": 0,
-  "invocations": 22
+  "invocations": 23
  },
- "last_ok_bar_close_ms": 1798254000000,
+ "last_ok_bar_close_ms": 1798257600000,
  "hours_since_last_ok": 0.07,
  "limits": {
   "window_hours": 24,
