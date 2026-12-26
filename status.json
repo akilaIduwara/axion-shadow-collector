@@ -1,18 +1,18 @@
 {
  "mode": "LIVE",
- "now_ms": 1798308262141,
+ "now_ms": 1798311862804,
  "store_ok": true,
  "store_problems": [],
- "records": 112,
+ "records": 113,
  "collector": {
-  "runs": 37,
-  "ok": 37,
+  "runs": 38,
+  "ok": 38,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 37,
+  "expected_hours": 38,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798308243528,
+  "last_successful_run_ms": 1798311843500,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
@@ -119,7 +119,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 1.5,
+  "days": 1.54,
   "minimum_days": 90,
   "maximum_days": 180
  }
