@@ -1,20 +1,20 @@
 {
  "level": "OK",
- "now_ms": 1798239862302,
+ "now_ms": 1798243524328,
  "window_start_ms": 1798178400000,
  "alerts": [],
  "counts": {
-  "due_hours": 17,
-  "ok_hours": 17,
+  "due_hours": 18,
+  "ok_hours": 18,
   "missed": 0,
   "missed_records": 0,
   "failed": 0,
   "delayed": 0,
   "duplicate": 0,
-  "invocations": 18
+  "invocations": 19
  },
- "last_ok_bar_close_ms": 1798239600000,
- "hours_since_last_ok": 0.07,
+ "last_ok_bar_close_ms": 1798243200000,
+ "hours_since_last_ok": 0.09,
  "limits": {
   "window_hours": 24,
   "delayed_min": 20,
