@@ -1,37 +1,38 @@
 {
  "mode": "LIVE",
- "now_ms": 1798448664206,
+ "now_ms": 1798452327364,
  "store_ok": true,
  "store_problems": [],
- "records": 219,
+ "records": 230,
  "collector": {
-  "runs": 76,
-  "ok": 76,
+  "runs": 77,
+  "ok": 77,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 76,
+  "expected_hours": 77,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798448644594,
-  "heartbeat_age_hours": 0.01,
+  "last_successful_run_ms": 1798452243540,
+  "heartbeat_age_hours": 0.02,
   "last_errors": []
  },
  "observations": {
-  "predictions": 132,
-  "pending_outcomes": 122,
-  "completed_outcomes": 10,
-  "candidates": 66
+  "predictions": 134,
+  "pending_outcomes": 116,
+  "completed_outcomes": 18,
+  "candidates": 67
  },
  "outcome_status": {
-  "RESOLVED": 10
+  "RESOLVED": 16,
+  "NO_STOP": 2
  },
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 66,
+   "predictions": 67,
    "selected": 1,
    "decisions": {
-    "BLOCKED": 66
+    "BLOCKED": 67
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -45,17 +46,17 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 4,
+    "n": 7,
     "days": 1,
-    "mean": -0.00691,
-    "median": 0.00594,
-    "low": -0.006906141008046561,
-    "high": -0.006906141008046561,
-    "win_rate": 0.5,
-    "worst": -0.06953,
-    "p05": -0.06074,
-    "profit_factor": 0.657,
-    "max_drawdown_daily_mean_sum": -0.00691
+    "mean": -0.03118,
+    "median": -0.00998,
+    "low": -0.03118332254973913,
+    "high": -0.03118332254973913,
+    "win_rate": 0.2857,
+    "worst": -0.17594,
+    "p05": -0.14402,
+    "profit_factor": 0.195,
+    "max_drawdown_daily_mean_sum": -0.03118
    },
    "selected_blocked": 1,
    "populations": {
@@ -65,7 +66,7 @@
    "by_regime": {},
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 4
+    "labels": 7
    },
    "evidence": {
     "minimum_met": false,
@@ -82,49 +83,74 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 66,
+   "predictions": 67,
    "selected": 3,
    "decisions": {
-    "BLOCKED": 66
+    "BLOCKED": 67
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
    "primary": {
-    "n": 0
+    "n": 1,
+    "days": 1,
+    "mean": -0.17594,
+    "median": -0.17594,
+    "low": -0.17594051860541848,
+    "high": -0.17594051860541848,
+    "win_rate": 0.0,
+    "worst": -0.17594,
+    "p05": -0.17594,
+    "profit_factor": 0.0,
+    "max_drawdown_daily_mean_sum": -0.17594
    },
    "secondary_normal_slippage": {
-    "n": 0
+    "n": 1,
+    "days": 1,
+    "mean": -0.17429,
+    "median": -0.17429,
+    "low": -0.17428646466815156,
+    "high": -0.17428646466815156,
+    "win_rate": 0.0,
+    "worst": -0.17429,
+    "p05": -0.17429,
+    "profit_factor": 0.0,
+    "max_drawdown_daily_mean_sum": -0.17429
    },
    "engine_population": {
     "n": 0
    },
    "g2_baseline": {
-    "n": 4,
+    "n": 7,
     "days": 1,
-    "mean": -0.00691,
-    "median": 0.00594,
-    "low": -0.006906141008046561,
-    "high": -0.006906141008046561,
-    "win_rate": 0.5,
-    "worst": -0.06953,
-    "p05": -0.06074,
-    "profit_factor": 0.657,
-    "max_drawdown_daily_mean_sum": -0.00691
+    "mean": -0.03118,
+    "median": -0.00998,
+    "low": -0.03118332254973913,
+    "high": -0.03118332254973913,
+    "win_rate": 0.2857,
+    "worst": -0.17594,
+    "p05": -0.14402,
+    "profit_factor": 0.195,
+    "max_drawdown_daily_mean_sum": -0.03118
    },
    "selected_blocked": 3,
    "populations": {
     "model_selection": "primary: every selected prediction whatever the engine decided (BLOCKED included); judges the MODEL only",
     "confirmation_engine": "engine_population: decision RESEARCH_LONG or RESEARCH_SHORT only, descriptive, no verdict; BLOCKED, NO_TRADE, CONFLICTED, RESEARCH_WATCH, INSUFFICIENT_DATA and INVALID_DATA never count as confirmations"
    },
-   "by_regime": {},
+   "by_regime": {
+    "MOMENTUM_EXPANSION": {
+     "n": 1,
+     "mean": -0.17594
+    }
+   },
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 4
+    "labels": 7
    },
    "evidence": {
     "minimum_met": false,
-    "selected_resolved": 0,
-    "days": 0,
+    "selected_resolved": 1,
+    "days": 1,
     "needed": {
      "expected": "Phase 5 selected about 0.9 candidates per day on this universe: about 80 in 90 days, so about 110-120 days are expected",
      "independent_days": 30,
@@ -141,7 +167,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 3.13,
+  "days": 3.17,
   "minimum_days": 90,
   "maximum_days": 180
  }
