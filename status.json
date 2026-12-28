@@ -1,38 +1,38 @@
 {
  "mode": "LIVE",
- "now_ms": 1798477462389,
+ "now_ms": 1798481063798,
  "store_ok": true,
  "store_problems": [],
- "records": 269,
+ "records": 278,
  "collector": {
-  "runs": 84,
-  "ok": 84,
+  "runs": 85,
+  "ok": 85,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 84,
+  "expected_hours": 85,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798477443569,
+  "last_successful_run_ms": 1798481043691,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 150,
+  "predictions": 154,
   "pending_outcomes": 116,
-  "completed_outcomes": 34,
-  "candidates": 75
+  "completed_outcomes": 38,
+  "candidates": 77
  },
  "outcome_status": {
-  "RESOLVED": 30,
+  "RESOLVED": 34,
   "NO_STOP": 4
  },
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 75,
+   "predictions": 77,
    "selected": 2,
    "decisions": {
-    "BLOCKED": 75
+    "BLOCKED": 77
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -46,17 +46,17 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 8,
+    "n": 9,
     "days": 1,
-    "mean": -0.02783,
-    "median": -0.00736,
-    "low": -0.02782620018083471,
-    "high": -0.02782620018083471,
-    "win_rate": 0.25,
+    "mean": -0.0195,
+    "median": -0.00474,
+    "low": -0.019501060827777177,
+    "high": -0.019501060827777177,
+    "win_rate": 0.3333,
     "worst": -0.17594,
-    "p05": -0.1387,
-    "profit_factor": 0.192,
-    "max_drawdown_daily_mean_sum": -0.02783
+    "p05": -0.13338,
+    "profit_factor": 0.363,
+    "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 2,
    "populations": {
@@ -66,7 +66,7 @@
    "by_regime": {},
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 8
+    "labels": 9
    },
    "evidence": {
     "minimum_met": false,
@@ -83,10 +83,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 75,
+   "predictions": 77,
    "selected": 4,
    "decisions": {
-    "BLOCKED": 75
+    "BLOCKED": 77
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -120,17 +120,17 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 8,
+    "n": 9,
     "days": 1,
-    "mean": -0.02783,
-    "median": -0.00736,
-    "low": -0.02782620018083471,
-    "high": -0.02782620018083471,
-    "win_rate": 0.25,
+    "mean": -0.0195,
+    "median": -0.00474,
+    "low": -0.019501060827777177,
+    "high": -0.019501060827777177,
+    "win_rate": 0.3333,
     "worst": -0.17594,
-    "p05": -0.1387,
-    "profit_factor": 0.192,
-    "max_drawdown_daily_mean_sum": -0.02783
+    "p05": -0.13338,
+    "profit_factor": 0.363,
+    "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 4,
    "populations": {
@@ -145,7 +145,7 @@
    },
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 8
+    "labels": 9
    },
    "evidence": {
     "minimum_met": false,
@@ -167,7 +167,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 3.46,
+  "days": 3.5,
   "minimum_days": 90,
   "maximum_days": 180
  }
