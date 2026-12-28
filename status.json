@@ -1,29 +1,29 @@
 {
  "mode": "LIVE",
- "now_ms": 1798466665815,
+ "now_ms": 1798470263815,
  "store_ok": true,
  "store_problems": [],
- "records": 258,
+ "records": 261,
  "collector": {
-  "runs": 81,
-  "ok": 81,
+  "runs": 82,
+  "ok": 82,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 81,
+  "expected_hours": 82,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798466643581,
+  "last_successful_run_ms": 1798470243566,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
   "predictions": 146,
-  "pending_outcomes": 116,
-  "completed_outcomes": 30,
+  "pending_outcomes": 114,
+  "completed_outcomes": 32,
   "candidates": 73
  },
  "outcome_status": {
-  "RESOLVED": 26,
+  "RESOLVED": 28,
   "NO_STOP": 4
  },
  "models": {
@@ -167,7 +167,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 3.34,
+  "days": 3.38,
   "minimum_days": 90,
   "maximum_days": 180
  }
