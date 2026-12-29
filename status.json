@@ -1,38 +1,38 @@
 {
  "mode": "LIVE",
- "now_ms": 1798506298041,
+ "now_ms": 1798509864175,
  "store_ok": true,
  "store_problems": [],
- "records": 307,
+ "records": 318,
  "collector": {
-  "runs": 92,
-  "ok": 92,
+  "runs": 93,
+  "ok": 93,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 92,
+  "expected_hours": 93,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798506243590,
-  "heartbeat_age_hours": 0.02,
+  "last_successful_run_ms": 1798509843583,
+  "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 164,
-  "pending_outcomes": 114,
-  "completed_outcomes": 50,
-  "candidates": 82
+  "predictions": 170,
+  "pending_outcomes": 116,
+  "completed_outcomes": 54,
+  "candidates": 85
  },
  "outcome_status": {
-  "RESOLVED": 44,
+  "RESOLVED": 48,
   "NO_STOP": 6
  },
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 82,
-   "selected": 2,
+   "predictions": 85,
+   "selected": 3,
    "decisions": {
-    "BLOCKED": 82
+    "BLOCKED": 85
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -58,7 +58,7 @@
     "profit_factor": 0.363,
     "max_drawdown_daily_mean_sum": -0.0195
    },
-   "selected_blocked": 2,
+   "selected_blocked": 3,
    "populations": {
     "model_selection": "primary: every selected prediction whatever the engine decided (BLOCKED included); judges the MODEL only",
     "confirmation_engine": "engine_population: decision RESEARCH_LONG or RESEARCH_SHORT only, descriptive, no verdict; BLOCKED, NO_TRADE, CONFLICTED, RESEARCH_WATCH, INSUFFICIENT_DATA and INVALID_DATA never count as confirmations"
@@ -83,10 +83,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 82,
+   "predictions": 85,
    "selected": 4,
    "decisions": {
-    "BLOCKED": 82
+    "BLOCKED": 85
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -167,7 +167,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 3.8,
+  "days": 3.84,
   "minimum_days": 90,
   "maximum_days": 180
  }
