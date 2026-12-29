@@ -1,29 +1,29 @@
 {
  "mode": "LIVE",
- "now_ms": 1798545862814,
+ "now_ms": 1798549463062,
  "store_ok": true,
  "store_problems": [],
- "records": 350,
+ "records": 355,
  "collector": {
-  "runs": 103,
-  "ok": 103,
+  "runs": 104,
+  "ok": 104,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 103,
+  "expected_hours": 104,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798545843592,
+  "last_successful_run_ms": 1798549443810,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
   "predictions": 184,
-  "pending_outcomes": 122,
-  "completed_outcomes": 62,
+  "pending_outcomes": 118,
+  "completed_outcomes": 66,
   "candidates": 92
  },
  "outcome_status": {
-  "RESOLVED": 56,
+  "RESOLVED": 60,
   "NO_STOP": 6
  },
  "models": {
@@ -46,16 +46,16 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 9,
-    "days": 1,
-    "mean": -0.0195,
-    "median": -0.00474,
+    "n": 10,
+    "days": 2,
+    "mean": -0.00725,
+    "median": -0.00453,
     "low": -0.019501060827777177,
-    "high": -0.019501060827777177,
-    "win_rate": 0.3333,
+    "high": 0.10300426214340985,
+    "win_rate": 0.4,
     "worst": -0.17594,
-    "p05": -0.13338,
-    "profit_factor": 0.363,
+    "p05": -0.12806,
+    "profit_factor": 0.737,
     "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 3,
@@ -66,7 +66,7 @@
    "by_regime": {},
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 9
+    "labels": 10
    },
    "evidence": {
     "minimum_met": false,
@@ -120,16 +120,16 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 9,
-    "days": 1,
-    "mean": -0.0195,
-    "median": -0.00474,
+    "n": 10,
+    "days": 2,
+    "mean": -0.00725,
+    "median": -0.00453,
     "low": -0.019501060827777177,
-    "high": -0.019501060827777177,
-    "win_rate": 0.3333,
+    "high": 0.10300426214340985,
+    "win_rate": 0.4,
     "worst": -0.17594,
-    "p05": -0.13338,
-    "profit_factor": 0.363,
+    "p05": -0.12806,
+    "profit_factor": 0.737,
     "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 4,
@@ -145,7 +145,7 @@
    },
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 9
+    "labels": 10
    },
    "evidence": {
     "minimum_met": false,
@@ -167,7 +167,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 4.25,
+  "days": 4.29,
   "minimum_days": 90,
   "maximum_days": 180
  }
