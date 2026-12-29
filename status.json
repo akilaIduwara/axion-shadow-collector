@@ -1,38 +1,38 @@
 {
  "mode": "LIVE",
- "now_ms": 1798574662797,
+ "now_ms": 1798578264732,
  "store_ok": true,
  "store_problems": [],
- "records": 388,
+ "records": 393,
  "collector": {
-  "runs": 111,
-  "ok": 111,
+  "runs": 112,
+  "ok": 112,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 111,
+  "expected_hours": 112,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798574643567,
+  "last_successful_run_ms": 1798578243511,
   "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 202,
+  "predictions": 204,
   "pending_outcomes": 128,
-  "completed_outcomes": 74,
-  "candidates": 101
+  "completed_outcomes": 76,
+  "candidates": 102
  },
  "outcome_status": {
-  "RESOLVED": 66,
+  "RESOLVED": 68,
   "NO_STOP": 8
  },
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 101,
+   "predictions": 102,
    "selected": 4,
    "decisions": {
-    "BLOCKED": 101
+    "BLOCKED": 102
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -66,16 +66,16 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 12,
+    "n": 13,
     "days": 2,
-    "mean": -0.00435,
-    "median": -0.00453,
+    "mean": -0.00388,
+    "median": -0.00433,
     "low": -0.019501060827777177,
-    "high": 0.041115889236741344,
-    "win_rate": 0.4167,
+    "high": 0.03127519694772722,
+    "win_rate": 0.4615,
     "worst": -0.17594,
-    "p05": -0.11742,
-    "profit_factor": 0.824,
+    "p05": -0.1121,
+    "profit_factor": 0.83,
     "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 4,
@@ -91,7 +91,7 @@
    },
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 12
+    "labels": 13
    },
    "evidence": {
     "minimum_met": false,
@@ -108,10 +108,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 101,
+   "predictions": 102,
    "selected": 5,
    "decisions": {
-    "BLOCKED": 101
+    "BLOCKED": 102
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -145,16 +145,16 @@
     "n": 0
    },
    "g2_baseline": {
-    "n": 12,
+    "n": 13,
     "days": 2,
-    "mean": -0.00435,
-    "median": -0.00453,
+    "mean": -0.00388,
+    "median": -0.00433,
     "low": -0.019501060827777177,
-    "high": 0.041115889236741344,
-    "win_rate": 0.4167,
+    "high": 0.03127519694772722,
+    "win_rate": 0.4615,
     "worst": -0.17594,
-    "p05": -0.11742,
-    "profit_factor": 0.824,
+    "p05": -0.1121,
+    "profit_factor": 0.83,
     "max_drawdown_daily_mean_sum": -0.0195
    },
    "selected_blocked": 5,
@@ -174,7 +174,7 @@
    },
    "calibration": {
     "status": "PROBABILITY_NOT_VERIFIED",
-    "labels": 12
+    "labels": 13
    },
    "evidence": {
     "minimum_met": false,
@@ -196,7 +196,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 4.59,
+  "days": 4.63,
   "minimum_days": 90,
   "maximum_days": 180
  }
