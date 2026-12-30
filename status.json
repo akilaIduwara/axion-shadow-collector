@@ -1,26 +1,26 @@
 {
  "mode": "LIVE",
- "now_ms": 1798635909105,
+ "now_ms": 1798639466662,
  "store_ok": true,
  "store_problems": [],
- "records": 467,
+ "records": 472,
  "collector": {
-  "runs": 128,
-  "ok": 128,
+  "runs": 129,
+  "ok": 129,
   "failed": 0,
   "missed_hours": 0,
-  "expected_hours": 128,
+  "expected_hours": 129,
   "missed_share": 0.0,
   "missed_rule": "hours without an OK run (MISSED, FAILED or no record) / hours since the start",
-  "last_successful_run_ms": 1798635843888,
-  "heartbeat_age_hours": 0.02,
+  "last_successful_run_ms": 1798639443568,
+  "heartbeat_age_hours": 0.01,
   "last_errors": []
  },
  "observations": {
-  "predictions": 246,
-  "pending_outcomes": 154,
+  "predictions": 250,
+  "pending_outcomes": 158,
   "completed_outcomes": 92,
-  "candidates": 123
+  "candidates": 125
  },
  "outcome_status": {
   "RESOLVED": 82,
@@ -29,10 +29,10 @@
  "models": {
   "logreg": {
    "model_id": "P5-Futures-logreg-2026-10-01-685058da",
-   "predictions": 123,
-   "selected": 5,
+   "predictions": 125,
+   "selected": 6,
    "decisions": {
-    "BLOCKED": 123
+    "BLOCKED": 125
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -78,7 +78,7 @@
     "profit_factor": 0.993,
     "max_drawdown_daily_mean_sum": -0.0195
    },
-   "selected_blocked": 5,
+   "selected_blocked": 6,
    "populations": {
     "model_selection": "primary: every selected prediction whatever the engine decided (BLOCKED included); judges the MODEL only",
     "confirmation_engine": "engine_population: decision RESEARCH_LONG or RESEARCH_SHORT only, descriptive, no verdict; BLOCKED, NO_TRADE, CONFLICTED, RESEARCH_WATCH, INSUFFICIENT_DATA and INVALID_DATA never count as confirmations"
@@ -108,10 +108,10 @@
   },
   "ridge": {
    "model_id": "P5-Futures-ridge-2026-10-01-685058da",
-   "predictions": 123,
-   "selected": 6,
+   "predictions": 125,
+   "selected": 7,
    "decisions": {
-    "BLOCKED": 123
+    "BLOCKED": 125
    },
    "no_trade_share": 0.0,
    "conflicted_share": 0.0,
@@ -157,7 +157,7 @@
     "profit_factor": 0.993,
     "max_drawdown_daily_mean_sum": -0.0195
    },
-   "selected_blocked": 6,
+   "selected_blocked": 7,
    "populations": {
     "model_selection": "primary: every selected prediction whatever the engine decided (BLOCKED included); judges the MODEL only",
     "confirmation_engine": "engine_population: decision RESEARCH_LONG or RESEARCH_SHORT only, descriptive, no verdict; BLOCKED, NO_TRADE, CONFLICTED, RESEARCH_WATCH, INSUFFICIENT_DATA and INVALID_DATA never count as confirmations"
@@ -196,7 +196,7 @@
   "FORWARD_EVALUATION_PENDING"
  ],
  "progress": {
-  "days": 5.3,
+  "days": 5.34,
   "minimum_days": 90,
   "maximum_days": 180
  }
