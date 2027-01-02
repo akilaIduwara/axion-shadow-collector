@@ -1,7 +1,7 @@
 {
  "level": "OK",
- "now_ms": 1798855476690,
- "window_start_ms": 1798772400000,
+ "now_ms": 1798859098820,
+ "window_start_ms": 1798776000000,
  "alerts": [],
  "counts": {
   "due_hours": 23,
@@ -13,7 +13,7 @@
   "duplicate": 0,
   "invocations": 24
  },
- "last_ok_bar_close_ms": 1798855200000,
+ "last_ok_bar_close_ms": 1798858800000,
  "hours_since_last_ok": 0.08,
  "limits": {
   "window_hours": 24,
